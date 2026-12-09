@@ -1,0 +1,3503 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>CarWash · Autowäsche · Neuwied</title>
+  <meta name="description" content="CarWash in Neuwied: Die Textil-Waschstraße im Neuwieder Industriegebiet Diestelfeld kombiniert manuelle Vorwäsche durch Personal mit einer kostenlosen Nachtrocknungsstation.">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("./fonts/inter.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #FFFFFF;
+      --bg-soft: #F4F9FC;
+      --bg-tint: #E0F2FE;
+      --surface: #FFFFFF;
+      --border: #D8E6EA;
+      --border-strong: #BDD5DF;
+      --text: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --brand: #0369A1;
+      --brand-ink: #0C4A6E;
+      --accent: #0284C7;
+      --accent-hover: #0369A1;
+      --success: #16A34A;
+      --success-tint: #DCFCE7;
+      --star: #F59E0B;
+      --danger: #DC2626;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --radius-btn: 10px;
+      --radius-card: 12px;
+      --radius-lg: 16px;
+      --radius-pill: 9999px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.10);
+      --container-max: 1200px;
+      --header-offset: 76px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--header-offset);
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    section[id] {
+      scroll-margin-top: var(--header-offset);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: clip;
+      padding-bottom: calc(76px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 28px;
+      }
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      stroke-width: 1.85;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon-sm {
+      width: 15px;
+      height: 15px;
+    }
+
+    .icon-lg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .icon-star {
+      fill: var(--star);
+      stroke: var(--star);
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 62px;
+      padding-block: 9px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .brand-mark {
+      display: none;
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-btn);
+      background-color: var(--bg-tint);
+      border: 1px solid var(--border);
+      color: var(--brand);
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 420px) {
+      .brand-mark {
+        display: grid;
+      }
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 15px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      word-break: normal;
+      overflow-wrap: anywhere;
+    }
+
+    @media (min-width: 768px) {
+      .brand-name {
+        font-size: 16.5px;
+      }
+    }
+
+    .brand-sub {
+      display: none;
+      font-size: 12px;
+      line-height: 1.25;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    @media (min-width: 640px) {
+      .brand-sub {
+        display: block;
+      }
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 1040px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+
+    .header-nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .header-nav-link:hover {
+      color: var(--brand);
+      background-color: var(--bg-soft);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn.header-cta-desktop {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .btn.header-cta-desktop {
+        display: inline-flex;
+      }
+    }
+
+    .btn-call-header {
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border-radius: 50%;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      border: 1px solid var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-weight: 600;
+      font-size: 14px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-call-header:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-call-label {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .btn-call-header {
+        width: auto;
+        height: 42px;
+        padding: 0 15px;
+        border-radius: var(--radius-btn);
+        background-color: var(--bg);
+        color: var(--text);
+        border-color: var(--border-strong);
+      }
+      .btn-call-header:hover {
+        background-color: var(--bg-soft);
+        border-color: var(--brand);
+        color: var(--brand);
+      }
+      .btn-call-label {
+        display: inline;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 18px;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 15px;
+      line-height: 1.25;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      text-align: center;
+    }
+
+    .btn-sm {
+      min-height: 42px;
+      padding: 9px 15px;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-soft);
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    .btn-soft {
+      background-color: var(--bg-tint);
+      color: var(--brand-ink);
+      border-color: transparent;
+    }
+
+    .btn-soft:hover {
+      background-color: #BAE6FD;
+    }
+
+    /* Status Pill */
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .status-dot.is-open {
+      background-color: var(--success);
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-soft) 100%);
+      border-bottom: 1px solid var(--border);
+      padding-block: 22px 32px;
+    }
+
+    @media (min-width: 960px) {
+      .hero {
+        padding-block: 52px 56px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.06fr 0.94fr;
+        gap: 44px;
+      }
+    }
+
+    .hero-top-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      background-color: var(--bg-tint);
+      color: var(--brand-ink);
+      border-radius: var(--radius-pill);
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .meister-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      background-color: var(--success-tint);
+      color: #166534;
+      border-radius: var(--radius-pill);
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 1.35rem + 2.6vw, 3.25rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      color: var(--text);
+      hyphens: auto;
+      overflow-wrap: break-word;
+    }
+
+    .hero-lead {
+      margin: 0 0 20px;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      max-width: 560px;
+    }
+
+    @media (min-width: 960px) {
+      .hero-lead {
+        font-size: 17px;
+      }
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 520px) {
+      .hero-ctas {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+    }
+
+    .hero-trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .stars-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .hero-rating-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+
+    .hero-rating-link:hover {
+      color: var(--brand);
+    }
+
+    .hero-address-inline {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .hero-photo-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      background-color: var(--bg-tint);
+      aspect-ratio: 16 / 9;
+      max-height: 220px;
+    }
+
+    @media (min-width: 960px) {
+      .hero-photo-wrap {
+        aspect-ratio: 4 / 3;
+        max-height: 440px;
+      }
+    }
+
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-photo-wrap.is-fallback {
+      display: none;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: 44px;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--bg);
+    }
+
+    .section-soft {
+      background-color: var(--bg-soft);
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding-block: 64px;
+      }
+    }
+
+    .section-head {
+      margin-bottom: 26px;
+      max-width: 700px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      margin-bottom: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--brand);
+      letter-spacing: -0.01em;
+    }
+
+    .section-title {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 1.2rem + 1.3vw, 2.25rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Cards & Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 680px) {
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1040px) {
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-card {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .service-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .service-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--bg-tint);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .service-price-pill {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--brand-ink);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .service-title {
+      margin: 0 0 6px;
+      font-size: 18px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .service-desc {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    /* Price Table */
+    .price-table-card {
+      overflow: hidden;
+    }
+
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .pt-mobile-cls {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      line-height: 1.25;
+      margin-bottom: 2px;
+    }
+
+    .pt-price-val {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--brand-ink);
+    }
+
+    @media (max-width: 639px) {
+      .price-table thead {
+        display: none;
+      }
+
+      .price-table tbody {
+        display: block;
+      }
+
+      .price-table tbody tr {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px 8px;
+        padding: 14px 16px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .price-table tbody tr:last-child {
+        border-bottom: none;
+      }
+
+      .price-table td {
+        display: block;
+        padding: 0;
+        border: none;
+        min-width: 0;
+      }
+
+      .price-table td:first-child {
+        grid-column: 1 / -1;
+      }
+
+      .price-table td:not(:first-child) {
+        background-color: var(--bg-soft);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 9px;
+      }
+    }
+
+    @media (min-width: 640px) {
+      .pt-mobile-cls {
+        display: none;
+      }
+
+      .price-table th,
+      .price-table td {
+        padding: 14px 14px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: middle;
+      }
+
+      .price-table thead th {
+        background-color: var(--bg-soft);
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--brand-ink);
+        line-height: 1.3;
+      }
+
+      .price-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .price-table tbody tr:hover {
+        background-color: #FAFDFE;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .price-table th,
+      .price-table td {
+        padding: 15px 18px;
+      }
+    }
+
+    .pt-sub {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .pt-service-name {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .pt-service-desc {
+      display: block;
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    .pt-price {
+      white-space: nowrap;
+    }
+
+    .table-footnote {
+      padding: 12px 16px;
+      background-color: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Calculator & Booking */
+    .calc-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .calc-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 24px;
+      }
+    }
+
+    .calc-panel {
+      padding: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .calc-panel {
+        padding: 24px;
+      }
+    }
+
+    .calc-step {
+      margin-bottom: 24px;
+    }
+
+    .calc-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 12px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .step-badge {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: var(--brand);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .class-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 560px) {
+      .class-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .class-btn {
+      padding: 12px 13px;
+      border-radius: var(--radius-btn);
+      border: 1.5px solid var(--border);
+      background-color: var(--surface);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .class-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .class-btn.is-active {
+      border-color: var(--brand);
+      background-color: var(--bg-tint);
+    }
+
+    .class-btn-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .class-btn-ex {
+      font-size: 12.5px;
+      line-height: 1.3;
+      color: var(--text-secondary);
+    }
+
+    .chips-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .service-chip {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-btn);
+      border: 1.5px solid var(--border);
+      background-color: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .service-chip.is-active {
+      border-color: var(--brand);
+      background-color: var(--bg-tint);
+    }
+
+    .chip-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .chip-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 1.5px solid var(--border-strong);
+      background-color: var(--surface);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: #FFFFFF;
+    }
+
+    .service-chip.is-active .chip-check {
+      background-color: var(--brand);
+      border-color: var(--brand);
+    }
+
+    .chip-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .chip-price {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--brand-ink);
+      flex-shrink: 0;
+    }
+
+    .calc-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 960px) {
+      .calc-sidebar {
+        position: sticky;
+        top: var(--header-offset);
+      }
+    }
+
+    .price-box {
+      padding: 20px;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+    }
+
+    .price-box-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .price-box-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .reset-btn {
+      background: transparent;
+      border: none;
+      padding: 4px 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand);
+      cursor: pointer;
+    }
+
+    .reset-btn:hover {
+      text-decoration: underline;
+    }
+
+    .price-total {
+      font-size: 32px;
+      line-height: 1.1;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--brand-ink);
+      margin-bottom: 4px;
+    }
+
+    .price-subline {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .summary-list {
+      list-style: none;
+      margin: 0;
+      padding: 12px 0 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+    }
+
+    .summary-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      color: var(--text-secondary);
+    }
+
+    .summary-list strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    @media (min-width: 520px) {
+      .form-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface);
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: 2px solid var(--accent);
+      border-color: var(--accent);
+    }
+
+    .field input.is-invalid {
+      border-color: var(--danger);
+    }
+
+    .field-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .field-hint.is-warn {
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    .form-feedback {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--danger);
+      min-height: 18px;
+    }
+
+    .calc-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Before / After Slider */
+    .ba-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .ba-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 36px;
+      }
+    }
+
+    .ba-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 10;
+      background-color: var(--bg-soft);
+      user-select: none;
+      touch-action: pan-y;
+    }
+
+    .ba-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .ba-before-wrap {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 50% 0 0);
+      pointer-events: none;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 12px;
+      z-index: 3;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background-color: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+    }
+
+    .ba-label-before {
+      left: 12px;
+    }
+
+    .ba-label-after {
+      right: 12px;
+    }
+
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background-color: #FFFFFF;
+      box-shadow: 0 0 8px rgba(15, 23, 42, 0.35);
+      z-index: 4;
+      pointer-events: none;
+      transform: translateX(-50%);
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #FFFFFF;
+      border: 2px solid var(--accent);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .ba-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 5;
+    }
+
+    .ba-caption {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+
+    .check-list .icon {
+      color: var(--success);
+      margin-top: 3px;
+    }
+
+    /* Wasch-Abo, Flotte, Gutschein */
+    .offers-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 900px) {
+      .offers-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .offer-card {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .offer-card.is-featured {
+      border-color: var(--accent);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F4F9FC 100%);
+    }
+
+    .offer-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .offer-badge.is-green {
+      background-color: var(--success-tint);
+      color: #166534;
+    }
+
+    .offer-badge.is-blue {
+      background-color: var(--bg-tint);
+      color: var(--brand-ink);
+    }
+
+    .offer-title {
+      margin: 0 0 8px;
+      font-size: 20px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .offer-desc {
+      margin: 0 0 14px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .offer-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    /* Ueber uns */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 36px;
+      }
+    }
+
+    .about-photo {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 10;
+      background-color: var(--bg-tint);
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-photo.is-fallback {
+      display: none;
+    }
+
+    .about-text {
+      margin: 0 0 18px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    /* Google Reviews */
+    .rating-card {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .rating-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 26px 28px;
+      }
+    }
+
+    .rating-score-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .rating-big {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .rating-note {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .highlights-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .highlight-card {
+      padding: 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .highlight-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background-color: var(--success-tint);
+      color: var(--success);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .highlight-title {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .highlight-sub {
+      display: block;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Hours & Directions */
+    .anfahrt-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .anfahrt-grid {
+        grid-template-columns: 1fr 1.1fr;
+      }
+    }
+
+    .hours-card {
+      padding: 22px;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 14.5px;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .hours-table td {
+      padding: 10px 8px;
+      color: var(--text-secondary);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .hours-table tr.is-today {
+      background-color: var(--bg-tint);
+    }
+
+    .hours-table tr.is-today td {
+      color: var(--brand-ink);
+      font-weight: 700;
+    }
+
+    .map-card {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .map-preview {
+      position: relative;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+      min-height: 210px;
+      overflow: hidden;
+    }
+
+    .map-preview svg {
+      width: 100%;
+      height: 210px;
+      display: block;
+    }
+
+    .map-pin-badge {
+      position: absolute;
+      left: 50%;
+      top: 44%;
+      transform: translate(14px, -50%);
+      max-width: calc(50% - 24px);
+      padding: 8px 12px;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      box-shadow: var(--shadow-sm);
+      pointer-events: none;
+    }
+
+    .map-pin-badge strong {
+      display: block;
+      font-size: 12.5px;
+      line-height: 1.25;
+      font-weight: 700;
+      color: var(--brand-ink);
+    }
+
+    .map-pin-badge span {
+      display: block;
+      font-size: 11.5px;
+      line-height: 1.25;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .map-card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .map-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      overflow: hidden;
+    }
+
+    .faq-summary {
+      list-style: none;
+      cursor: pointer;
+      min-height: 54px;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--text);
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      color: var(--brand);
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 18px 16px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--bg-soft);
+      padding-block: 36px 28px;
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+    }
+
+    .footer-heading {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .footer-links a,
+    .footer-legal-btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: var(--text-secondary);
+      cursor: pointer;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    .footer-links a:hover,
+    .footer-legal-btn:hover {
+      color: var(--brand);
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 768px) {
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    /* Floating Preview Chip (bottom-right) */
+    .preview-chip {
+      position: fixed;
+      right: 12px;
+      bottom: calc(74px + env(safe-area-inset-bottom));
+      z-index: 45;
+      max-width: calc(100vw - 24px);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 10px 7px 12px;
+      background-color: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-md);
+      font-size: 12px;
+      line-height: 1.25;
+      color: var(--text-secondary);
+    }
+
+    @media (min-width: 768px) {
+      .preview-chip {
+        right: 18px;
+        bottom: 18px;
+      }
+    }
+
+    .preview-chip strong {
+      color: var(--brand-ink);
+      font-weight: 700;
+    }
+
+    .preview-chip-close {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background-color: var(--bg-soft);
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      padding: 0;
+    }
+
+    .preview-chip-close:hover {
+      background-color: var(--bg-tint);
+      color: var(--brand-ink);
+    }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.98);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .mobile-sticky-bar.is-no-wa {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    .sticky-btn {
+      min-height: 44px;
+      padding: 6px 8px;
+      border-radius: var(--radius-btn);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface);
+      color: var(--text);
+    }
+
+    .sticky-btn.is-accent {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(122px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(12px);
+      z-index: 70;
+      background-color: var(--text);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: var(--radius-btn);
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 768px) {
+      .toast {
+        bottom: 64px;
+      }
+    }
+
+    /* Legal Modal */
+    dialog.legal-dialog {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 0;
+      width: min(560px, calc(100vw - 24px));
+      max-height: 85vh;
+      box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22);
+    }
+
+    dialog.legal-dialog::backdrop {
+      background-color: rgba(15, 23, 42, 0.45);
+    }
+
+    .dialog-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dialog-head h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .dialog-close {
+      width: 40px;
+      height: 40px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .dialog-body {
+      padding: 20px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      overflow-y: auto;
+    }
+
+    .dialog-body p {
+      margin: 0 0 12px;
+    }
+
+    .dialog-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="site-config" hidden
+    data-name="CarWash"
+    data-category="Autowäsche · Neuwied"
+    data-street="Stettiner Str. 25"
+    data-city="56564 Neuwied"
+    data-town="Neuwied"
+    data-phone="+49 (0)2631 946688"
+    data-phone-href="tel:+492631946688"
+    data-wa=""
+    data-rating="4,4"
+    data-reviews="498"
+    data-maps-url="https://www.google.com/maps/search/?api=1&query=CarWash%20Stettiner%20Str.%2025%2C%2056564%20Neuwied"
+    data-highlights="Textil-Waschstraße mit Vorwäsche|Kostenlose Nachtrocknungsstation|Samstags bis 17:00 geöffnet"
+    data-meister=""
+    data-year="2026"></div>
+
+  <script type="application/json" id="data-hours">{"1": [8, 19], "2": [8, 19], "3": [8, 19], "4": [8, 19], "5": [8, 19], "6": [8, 18]}</script>
+  <script type="application/json" id="data-services">[{"id": "aussen", "name": "Außenwäsche", "desc": "Vorwäsche, Schaum, Felgen, Trocknen", "prices": [15, 19, 25]}, {"id": "innen", "name": "Innenreinigung", "desc": "Saugen, Cockpit, Scheiben innen", "prices": [29, 35, 45]}, {"id": "komplett", "name": "Komplett innen + außen", "desc": "das Rundum-Paket", "prices": [39, 49, 59]}, {"id": "wachs", "name": "Heißwachs / Politur-Finish", "desc": "Glanz und Abperleffekt", "prices": [9, 12, 15]}, {"id": "keramik", "name": "Keramik-Schutz", "desc": "auf Anfrage, ab", "prices": [199, 249, 299]}]</script>
+  <script type="application/json" id="data-classes">[{"name": "Kleinwagen", "ex": "Polo, Corsa, i20, Fiesta"}, {"name": "Kompakt / Kombi", "ex": "Golf, Astra, A4, 3er, Octavia"}, {"name": "SUV / Van", "ex": "Tiguan, X5, Sharan, V-Klasse"}]</script>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon icon-lg" viewBox="0 0 24 24">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">CarWash</span>
+          <span class="brand-sub">Autowäsche · Neuwied</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Hauptnavigation">
+        <a href="#leistungen" class="header-nav-link">Leistungen</a>
+        <a href="#preise" class="header-nav-link">Preise</a>
+        <a href="#abo" class="header-nav-link">Wasch-Abo</a>
+        <a href="#ueber-uns" class="header-nav-link">Über uns</a>
+        <a href="#anfahrt" class="header-nav-link">Anfahrt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#rechner" class="btn btn-primary btn-sm header-cta-desktop">Termin anfragen</a>
+        <a href="tel:+492631946688" class="btn-call-header" aria-label="Anrufen (+49 (0)2631 946688)">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="btn-call-label">Anrufen</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-top-meta">
+            <span class="hero-kicker">Autowäsche · Neuwied</span>
+            <span class="status-pill" aria-live="polite">
+              <span class="status-dot" id="hero-status-dot"></span>
+              <span id="hero-status-text">Öffnungszeiten werden geladen…</span>
+            </span>
+            <span class="meister-badge" data-meister-el hidden>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Meisterbetrieb</span>
+            </span>
+          </div>
+
+          <h1>Sauber glänzen in Neuwied</h1>
+          <p class="hero-lead">Die Textil-Waschstraße im Neuwieder Industriegebiet Diestelfeld kombiniert manuelle Vorwäsche durch Personal mit einer kostenlosen Nachtrocknungsstation.</p>
+
+          <div class="hero-ctas">
+            <a href="#rechner" class="btn btn-primary">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2"/>
+                <line x1="8" y1="6" x2="16" y2="6"/>
+                <line x1="8" y1="10" x2="10" y2="10"/>
+                <line x1="14" y1="10" x2="16" y2="10"/>
+                <line x1="8" y1="14" x2="10" y2="14"/>
+                <line x1="14" y1="14" x2="16" y2="14"/>
+                <line x1="8" y1="18" x2="16" y2="18"/>
+              </svg>
+              <span>Preis berechnen</span>
+            </a>
+            <a href="tel:+492631946688" class="btn btn-secondary">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Anrufen · +49 (0)2631 946688</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-row">
+            <a href="#bewertungen" class="hero-rating-link">
+              <span class="stars-inline" aria-hidden="true">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+              <span class="tabular">4,4 bei Google · 498 Bewertungen</span>
+            </a>
+            <span class="hero-address-inline">Stettiner Str. 25, 56564 Neuwied</span>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img src="./img/hero.jpg" alt="Fahrzeugwäsche mit Aktivschaum bei CarWash in Neuwied" width="1600" height="893" fetchpriority="high" decoding="async" onerror="this.parentElement.classList.add('is-fallback')">
+        </div>
+      </div>
+    </section>
+
+    <!-- LEISTUNGEN -->
+    <section class="section" id="leistungen">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Wasch- &amp; Pflegeprogramme</span>
+          <h2 class="section-title">Leistungen im Überblick</h2>
+          <p class="section-desc">
+            Von der schonenden Außenwäsche bis zur Komplettpflege. Alle Programme lassen sich direkt im Preisrechner kombinieren.
+          </p>
+        </div>
+
+        <div class="services-grid" id="services-cards">
+          <!-- Rendered from SERVICES_JSON -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PREISLISTE -->
+    <section class="section section-soft" id="preise">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Klare Übersicht nach Fahrzeuggröße</span>
+          <h2 class="section-title">Preisliste</h2>
+          <p class="section-desc">
+            Transparente Orientierung nach Fahrzeugklasse — direkt abgestimmt auf Kleinwagen, Kombi und SUV oder Van.
+          </p>
+        </div>
+
+        <div class="card price-table-card">
+          <table class="price-table" aria-label="Preisliste nach Fahrzeugklasse">
+            <thead id="price-table-head">
+              <!-- Rendered from CLASSES_JSON -->
+            </thead>
+            <tbody id="price-table-body">
+              <!-- Rendered from SERVICES_JSON -->
+            </tbody>
+          </table>
+          <div class="table-footnote">
+            <span>Beispielpreise – Sie legen Ihre Preise fest</span>
+            <a href="#rechner" style="color: var(--brand); font-weight: 600;">Direkt im Rechner kombinieren →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREISRECHNER + TERMINANFRAGE -->
+    <section class="section" id="rechner">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Preisrechner &amp; Anfrage</span>
+          <h2 class="section-title">Preis berechnen &amp; Wunschtermin anfragen</h2>
+          <p class="section-desc">
+            Fahrzeuggröße wählen, Programme anklicken und unverbindlich per WhatsApp oder Telefon anfragen.
+          </p>
+        </div>
+
+        <div class="calc-layout">
+          <div class="card calc-panel">
+            <div class="calc-step">
+              <h3 class="step-heading">
+                <span class="step-badge tabular">1</span>
+                <span>Fahrzeugklasse wählen</span>
+              </h3>
+              <div class="class-grid" id="calc-classes" role="radiogroup" aria-label="Fahrzeugklasse">
+                <!-- Rendered from CLASSES_JSON -->
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <h3 class="step-heading">
+                <span class="step-badge tabular">2</span>
+                <span>Programme auswählen</span>
+              </h3>
+              <div class="chips-grid" id="calc-services">
+                <!-- Rendered from SERVICES_JSON -->
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-sidebar">
+            <div class="price-box" aria-live="polite">
+              <div class="price-box-head">
+                <span class="price-box-label">Geschätzter Preisrahmen</span>
+                <button type="button" class="reset-btn" id="calc-reset">Zurücksetzen</button>
+              </div>
+              <div class="price-total tabular" id="calc-total">0 €</div>
+              <div class="price-subline" id="calc-subline">Beispielpreise – Sie legen Ihre Preise fest</div>
+              <ul class="summary-list" id="calc-summary-list">
+                <li><span>Noch kein Paket gewählt</span><strong class="tabular">—</strong></li>
+              </ul>
+            </div>
+
+            <form class="card calc-panel" id="booking-form" novalidate>
+              <h3 class="step-heading" style="margin-bottom: 14px;">
+                <span class="step-badge tabular">3</span>
+                <span>Termin unverbindlich anfragen</span>
+              </h3>
+
+              <div class="form-grid">
+                <div class="form-grid form-grid-2">
+                  <div class="field">
+                    <label for="f-date">Wunschdatum (Mo–Sa)</label>
+                    <input type="date" id="f-date" name="date">
+                    <span class="field-hint" id="f-date-hint">Frühestens ab morgen</span>
+                  </div>
+                  <div class="field">
+                    <label for="f-time">Wunschzeit</label>
+                    <select id="f-time" name="time">
+                      <option value="Flexibel (Mo–Sa)">Flexibel</option>
+                      <option value="08:30 Uhr">08:30 Uhr</option>
+                      <option value="10:00 Uhr">10:00 Uhr</option>
+                      <option value="12:00 Uhr">12:00 Uhr</option>
+                      <option value="14:00 Uhr">14:00 Uhr</option>
+                      <option value="16:00 Uhr">16:00 Uhr</option>
+                      <option value="18:00 Uhr">18:00 Uhr</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid form-grid-2">
+                  <div class="field">
+                    <label for="f-name">Ihr Name *</label>
+                    <input type="text" id="f-name" name="name" autocomplete="name" placeholder="Vor- und Nachname" required>
+                  </div>
+                  <div class="field">
+                    <label for="f-phone">Telefon *</label>
+                    <input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder="z. B. 0170 0000000" required>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="f-model">Fahrzeugmodell (optional)</label>
+                  <input type="text" id="f-model" name="model" placeholder="z. B. VW Golf, Mercedes GLC, Transporter">
+                </div>
+
+                <div class="form-feedback" id="form-feedback" role="alert"></div>
+
+                <div class="calc-actions">
+                  <button type="button" class="btn btn-primary" id="btn-whatsapp" data-wa-el>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                    </svg>
+                    <span>Per WhatsApp anfragen</span>
+                  </button>
+                  <a href="tel:+492631946688" class="btn btn-secondary" id="btn-call-booking">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>Anrufen (+49 (0)2631 946688)</span>
+                  </a>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VORHER / NACHHER -->
+    <section class="section section-soft" id="vorher-nachher">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Sichtbarer Unterschied</span>
+          <h2 class="section-title">Vorher / Nachher: Sauberkeit &amp; Lackschutz</h2>
+          <p class="section-desc">
+            Schieben Sie den Regler zur Seite und vergleichen Sie Alltagsverschmutzung mit einem gepflegten Finish.
+          </p>
+        </div>
+
+        <div class="ba-layout">
+          <div>
+            <div class="ba-frame" id="ba-frame">
+              <img class="ba-img" src="./img/after.jpg" alt="Sauber gewaschener und geschützter Fahrzeuglack nach der Wäsche" width="1100" height="821" decoding="async">
+              <div class="ba-before-wrap" id="ba-before-wrap">
+                <img class="ba-img" src="./img/before.jpg" alt="Verschmutztes Fahrzeug vor der Wäsche" width="1100" height="821" decoding="async">
+              </div>
+              <span class="ba-label ba-label-before">Vorher</span>
+              <span class="ba-label ba-label-after">Nachher</span>
+              <div class="ba-divider" id="ba-divider" aria-hidden="true">
+                <div class="ba-handle">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M8 9l-3 3 3 3M16 9l3 3-3 3"/>
+                  </svg>
+                </div>
+              </div>
+              <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Vergleich">
+            </div>
+            <div class="ba-caption">Beispieldarstellung: Vorwäsche, Felgenreinigung &amp; Versiegelung</div>
+          </div>
+
+          <div>
+            <h3 style="margin: 0 0 14px; font-size: 20px; font-weight: 700; letter-spacing: -0.015em;">Warum sich regelmäßige Pflege lohnt</h3>
+            <ul class="check-list" style="margin-bottom: 20px;">
+              <li>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Schonende Schaum-Vorwäsche löst Insekten, Bremsstaub und Straßenschmutz vor dem Hauptgang</span>
+              </li>
+              <li>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Heißwachs- oder Keramik-Finish schützt vor Streusalz, Baumharz und UV-Ausbleichung</span>
+              </li>
+              <li>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Klare Scheiben, saubere Felgen und gepflegter Innenraum für den Werterhalt</span>
+              </li>
+            </ul>
+            <a href="#rechner" class="btn btn-primary">Passendes Programm wählen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WASCH-ABO, FIRMEN / FLOTTE, GUTSCHEIN -->
+    <section class="section" id="abo">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Mehrwert für Stammkunden &amp; Betriebe</span>
+          <h2 class="section-title">Wasch-Abo, Firmen &amp; Flotte, Gutschein</h2>
+          <p class="section-desc">
+            Ob regelmäßige Wäsche mit Preisvorteil, Sammelrechnung für Firmenwagen oder Geschenkgutschein — alle Angebote lassen sich flexibel auf Ihren Betrieb abstimmen.
+          </p>
+        </div>
+
+        <div class="offers-grid">
+          <!-- Wasch-Abo -->
+          <article class="card offer-card is-featured">
+            <div>
+              <span class="offer-badge is-green">Sparvorteil für Vielfahrer</span>
+              <h3 class="offer-title">Wasch-Abo &amp; Waschkarte</h3>
+              <p class="offer-desc">
+                Ideal für alle, die regelmäßig sauber fahren möchten: monatliche Waschflatrate oder Guthabenkarte mit Auflade-Bonus (Platzhalter für Ihr Modell).
+              </p>
+              <ul class="check-list">
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Attraktiver Preisvorteil gegenüber Einzelwäschen</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Ohne Kleingeld direkt durchfahren</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Konditionen individuell festlegbar</span>
+                </li>
+              </ul>
+            </div>
+            <div class="offer-actions">
+              <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-wa-el data-wa-abo>Abo per WhatsApp anfragen</a>
+              <a href="tel:+492631946688" class="btn btn-secondary btn-sm">Telefonisch informieren</a>
+            </div>
+          </article>
+
+          <!-- Firmen / Flotte -->
+          <article class="card offer-card">
+            <div>
+              <span class="offer-badge is-blue">Gewerbekunden</span>
+              <h3 class="offer-title">Firmen &amp; Flotte</h3>
+              <p class="offer-desc">
+                Ein gepflegter Fuhrpark ist Ihre Visitenkarte vor Ort. Für Dienstwagen, Handwerker-Busse und Transporter bieten wir feste Firmenkonditionen.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Übersichtliche Sammelrechnung statt Einzelbelege</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Staffelpreise ab mehreren Fahrzeugen</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Schnelle Abwicklung ohne Wartezeit</span>
+                </li>
+              </ul>
+            </div>
+            <div class="offer-actions">
+              <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-soft btn-sm" data-wa-el data-wa-b2b>Flotte anfragen</a>
+              <a href="tel:+492631946688" class="btn btn-secondary btn-sm">Flotten-Kontakt (+49 (0)2631 946688)</a>
+            </div>
+          </article>
+
+          <!-- Gutschein -->
+          <article class="card offer-card">
+            <div>
+              <span class="offer-badge is-green">Beliebtes Geschenk</span>
+              <h3 class="offer-title">Wasch- &amp; Pflegegutschein</h3>
+              <p class="offer-desc">
+                Ein glänzendes Auto passt zu jedem Anlass. Verschenken Sie frei wählbare Beträge oder ein komplettes Innen- und Außenpaket.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Wert oder Wunschpaket flexibel wählbar</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Direkt vor Ort in Neuwied abholbar</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Ideal für Geburtstag, Feiertage &amp; Mitarbeiter</span>
+                </li>
+              </ul>
+            </div>
+            <div class="offer-actions">
+              <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-soft btn-sm" data-wa-el data-wa-gutschein>Gutschein per WhatsApp</a>
+              <a href="tel:+492631946688" class="btn btn-secondary btn-sm">Gutschein telefonisch anfragen</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UEBER UNS -->
+    <section class="section section-soft" id="ueber-uns">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photo">
+            <img src="./img/interior.jpg" alt="Sauber gepflegter Fahrzeuginnenraum bei CarWash in Neuwied" width="1100" height="821" decoding="async" onerror="this.parentElement.classList.add('is-fallback')">
+          </div>
+
+          <div>
+            <span class="section-kicker">Über uns</span>
+            <h2 class="section-title">Über CarWash</h2>
+            <div style="margin-bottom: 12px;" data-meister-el hidden>
+              <span class="meister-badge">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Geprüfter Meisterbetrieb</span>
+              </span>
+            </div>
+            <p class="about-text">Wir betreiben eine Textil-Waschstraße im Gewerbegebiet Diestelfeld in Neuwied. Vor jeder Einfahrt übernimmt unser Personal eine gründliche manuelle Vorwäsche, danach steht eine kostenlose Nachtrocknungsstation bereit. Wir sind Mo–Fr 08:00–19:00 Uhr und Sa 08:00–17:00 Uhr für Sie da.</p>
+            <ul class="check-list" id="about-highlights">
+              <!-- Rendered from HIGHLIGHTS -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE BEWERTUNGEN -->
+    <section class="section" id="bewertungen">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Kundenstimmen &amp; Google-Profil</span>
+          <h2 class="section-title">Das loben Kunden</h2>
+        </div>
+
+        <div class="card rating-card">
+          <div class="rating-score-wrap">
+            <div class="rating-big">
+              <span class="stars-inline" aria-hidden="true">
+                <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+              <span class="tabular">4,4 ★ bei Google · 498 Bewertungen</span>
+            </div>
+            <span class="rating-note">Ihre echten Google-Bewertungen werden nach Freigabe hier live eingebunden.</span>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=CarWash%20Stettiner%20Str.%2025%2C%2056564%20Neuwied" target="_blank" rel="noopener" class="btn btn-secondary">
+            <span>Alle Bewertungen auf Google</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+
+        <div class="highlights-grid" id="highlights-grid">
+          <div class="card highlight-card">
+            <span class="highlight-icon" aria-hidden="true">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <div>
+              <strong class="highlight-title">Textil-Waschstraße mit Vorwäsche|Kostenlose Nachtrocknungsstation|Samstags bis 17:00 geöffnet</strong>
+              <span class="highlight-sub">Stärke laut Kundenrückmeldungen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OEFFNUNGSZEITEN & ANFAHRT -->
+    <section class="section section-soft" id="anfahrt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Standort &amp; Öffnungszeiten</span>
+          <h2 class="section-title">Ihr Weg zu CarWash</h2>
+          <p class="section-desc">
+            Stettiner Str. 25, 56564 Neuwied — direkte Anfahrt ohne Umwege.
+          </p>
+        </div>
+
+        <div class="anfahrt-grid">
+          <div class="card hours-card">
+            <div class="status-pill" aria-live="polite">
+              <span class="status-dot" id="anfahrt-status-dot"></span>
+              <span id="anfahrt-status-text">Öffnungszeiten werden geladen…</span>
+            </div>
+            <h3 style="margin: 14px 0 4px; font-size: 18px; font-weight: 700;">Öffnungszeiten</h3>
+            <table class="hours-table" aria-label="Öffnungszeiten">
+              <tbody id="hours-table-body">
+                <!-- Rendered from HOURS_JSON -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card map-card">
+            <div class="map-preview" aria-label="Statische Anfahrtsskizze 56564 Neuwied">
+              <svg viewBox="0 0 560 210" role="img" aria-label="Lageplan CarWash in Neuwied">
+                <defs>
+                  <pattern id="map-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                    <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E2EEF4" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="560" height="210" fill="#F4F9FC"/>
+                <rect width="560" height="210" fill="url(#map-grid)"/>
+                <path d="M -20 175 C 140 155, 310 128, 580 50" fill="none" stroke="#CBDCE6" stroke-width="10"/>
+                <path d="M -20 175 C 140 155, 310 128, 580 50" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="8 6"/>
+                <path d="M 190 210 L 245 105 L 315 15" fill="none" stroke="#D8E6EA" stroke-width="6"/>
+                <path d="M 100 72 L 410 118" fill="none" stroke="#D8E6EA" stroke-width="4"/>
+                <circle cx="272" cy="92" r="24" fill="rgba(2, 132, 199, 0.14)" stroke="#0284C7" stroke-width="1.5"/>
+                <circle cx="272" cy="92" r="7" fill="#0284C7" stroke="#FFFFFF" stroke-width="2.5"/>
+              </svg>
+              <div class="map-pin-badge">
+                <strong>CarWash</strong>
+                <span>56564 Neuwied</span>
+              </div>
+            </div>
+            <div class="map-card-body">
+              <div>
+                <strong style="display: block; font-size: 16px; color: var(--text);">Stettiner Str. 25, 56564 Neuwied</strong>
+                <span class="rating-note">DSGVO-Hinweis: Erst beim Klick auf „Route planen“ öffnen Sie Google Maps.</span>
+              </div>
+              <div class="map-actions">
+                <a href="https://www.google.com/maps/search/?api=1&query=CarWash%20Stettiner%20Str.%2025%2C%2056564%20Neuwied" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>Route planen</span>
+                </a>
+                <a href="tel:+492631946688" class="btn btn-secondary btn-sm">Anrufen</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Häufige Fragen</span>
+          <h2 class="section-title">Kurz beantwortet</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="card faq-item" open>
+            <summary class="faq-summary">
+              <span>Ist die Wäsche lackschonend?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Ja. Eine gründliche Vorwäsche mit Aktivschaum löst groben Schmutz, Sand und Insektenreste vorab, bevor weiches Waschmaterial oder sanfte Handwäsche zum Einsatz kommt. Auf Wunsch ergänzen wir Wachs- oder Keramikschutz.
+            </div>
+          </details>
+
+          <details class="card faq-item">
+            <summary class="faq-summary">
+              <span>Brauche ich für eine Außenwäsche einen Termin?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Eine reguläre Außenwäsche geht in der Regel direkt vor Ort ohne Termin. Für Innenreinigung, Komplettpakete oder Keramik-Schutz empfehlen wir eine kurze Anfrage über den Rechner.
+            </div>
+          </details>
+
+          <details class="card faq-item">
+            <summary class="faq-summary">
+              <span>Können auch Transporter oder Wohnmobile gewaschen werden?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Größere Fahrzeuge, SUVs, Transporter und Wohnmobile sind je nach Durchfahrtshöhe und -breite in vielen Fällen möglich. Fragen Sie bei Sondermaßen gerne kurz unter +49 (0)2631 946688 nach.
+            </div>
+          </details>
+
+          <details class="card faq-item">
+            <summary class="faq-summary">
+              <span>Wie funktioniert das Wasch-Abo bzw. der Gutschein?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Beide Bereiche sind als klare Vorlage vorbereitet: Sie legen Ihre Abo-Staffeln, Waschkarten-Boni und Gutscheinwerte fest — Kunden können dann direkt per WhatsApp oder Telefon anfragen.
+            </div>
+          </details>
+
+          <details class="card faq-item">
+            <summary class="faq-summary">
+              <span>Sind die angegebenen Preise verbindlich?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Die gezeigten Beträge sind Beispielpreise zur Orientierung nach Fahrzeuggröße. Bei der Live-Schaltung Ihrer Website übernehmen wir exakt Ihre eigenen Tarife und Pakete.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading">CarWash</h3>
+          <p style="margin: 0 0 6px;">Autowäsche · Neuwied</p>
+          <p style="margin: 0 0 4px;">Stettiner Str. 25, 56564 Neuwied</p>
+          <p style="margin: 0;"><a href="tel:+492631946688" class="tabular" style="color: var(--brand); font-weight: 600;">+49 (0)2631 946688</a></p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Bereiche</h3>
+          <ul class="footer-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#preise">Preisliste</a></li>
+            <li><a href="#rechner">Preisrechner</a></li>
+            <li><a href="#abo">Wasch-Abo &amp; Flotte</a></li>
+            <li><a href="#ueber-uns">Über uns</a></li>
+            <li><a href="#anfahrt">Öffnungszeiten &amp; Anfahrt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Rechtliches &amp; Kontakt</h3>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-legal-btn" data-legal="impressum">Impressum</button></li>
+            <li><button type="button" class="footer-legal-btn" data-legal="datenschutz">Datenschutz</button></li>
+            <li data-wa-el><a href="https://wa.me/" target="_blank" rel="noopener" data-wa-quick>WhatsApp schreiben</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=CarWash%20Stettiner%20Str.%2025%2C%2056564%20Neuwied" target="_blank" rel="noopener">Google Maps öffnen</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Vorschau für CarWash · 2026 · Beispielpreise und Platzhaltertexte.</span>
+        <span>4,4 ★ bei Google · 498 Bewertungen</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING PREVIEW CHIP -->
+  <div class="preview-chip" id="preview-chip" role="status">
+    <span>Vorschau für <strong>CarWash</strong></span>
+    <button type="button" class="preview-chip-close" id="preview-chip-close" aria-label="Vorschau-Hinweis schließen">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- MOBILE STICKY BAR -->
+  <nav class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Schnellaktionen mobil">
+    <a href="tel:+492631946688" class="sticky-btn">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Anrufen</span>
+    </a>
+    <a href="https://wa.me/" target="_blank" rel="noopener" class="sticky-btn" data-wa-el data-wa-quick>
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#rechner" class="sticky-btn is-accent">
+      <span>Preis</span>
+    </a>
+  </nav>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- LEGAL MODAL -->
+  <dialog class="legal-dialog" id="legal-modal" aria-labelledby="legal-modal-title">
+    <div class="dialog-head">
+      <h3 id="legal-modal-title">Impressum</h3>
+      <button type="button" class="dialog-close" id="legal-modal-close" aria-label="Fenster schließen">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="dialog-body" id="legal-modal-body"></div>
+  </dialog>
+
+  <script>
+    const DEFAULT_HOURS = {
+      "1": [7, 21],
+      "2": [7, 21],
+      "3": [7, 21],
+      "4": [7, 21],
+      "5": [7, 21],
+      "6": [7, 21]
+    };
+
+    const DEFAULT_CLASSES = [
+      { name: "Kleinwagen", ex: "Polo, Corsa, i20, Fiesta" },
+      { name: "Kompakt / Kombi", ex: "Golf, Astra, A4, 3er, Octavia" },
+      { name: "SUV / Van", ex: "Tiguan, X5, Sharan, V-Klasse" }
+    ];
+
+    const DEFAULT_SERVICES = [
+      { id: "aussen", name: "Außenwäsche", desc: "Vorwäsche, Schaum, Felgen, Trocknen", prices: [15, 19, 25] },
+      { id: "innen", name: "Innenreinigung", desc: "Saugen, Cockpit, Scheiben innen", prices: [29, 35, 45] },
+      { id: "komplett", name: "Komplett innen + außen", desc: "das Rundum-Paket", prices: [39, 49, 59] },
+      { id: "wachs", name: "Heißwachs / Politur-Finish", desc: "Glanz und Abperleffekt", prices: [9, 12, 15] },
+      { id: "keramik", name: "Keramik-Schutz", desc: "auf Anfrage, ab", prices: [199, 249, 299] }
+    ];
+
+    function readDatasetConfig() {
+      const el = document.getElementById("site-config");
+      const raw = el ? el.dataset : {};
+      const clean = (v, fallback) => {
+        if (!v || /^\{\{.+\}\}$/.test(v.trim())) return fallback;
+        return v.trim();
+      };
+      const rawWa = raw.wa ? raw.wa.trim() : "";
+      const wa = /^\{\{.+\}\}$/.test(rawWa) ? "" : rawWa.replace(/[^0-9]/g, "");
+      const rawMeister = raw.meister ? raw.meister.trim() : "";
+      const meister = rawMeister === "1";
+
+      return {
+        name: clean(raw.name, "Waschpark Muster"),
+        category: clean(raw.category, "Autowäsche & Waschpark"),
+        street: clean(raw.street, "Musterstraße 1"),
+        city: clean(raw.city, "56642 Kruft"),
+        town: clean(raw.town, "Kruft"),
+        phone: clean(raw.phone, "+49 2652 000000"),
+        phoneHref: clean(raw.phoneHref, "tel:+492652000000"),
+        wa,
+        rating: clean(raw.rating, "4,8"),
+        reviews: clean(raw.reviews, "120"),
+        mapsUrl: clean(raw.mapsUrl, "https://www.google.com/maps"),
+        highlights: clean(raw.highlights, "Schonende Vorwäsche | Saubere Waschboxen | Kurze Wartezeiten"),
+        meister,
+        year: clean(raw.year, String(new Date().getFullYear()))
+      };
+    }
+
+    function readJsonScript(id, fallback) {
+      const el = document.getElementById(id);
+      if (!el) return fallback;
+      let txt = (el.textContent || "").trim();
+      if (!txt || /^\{\{.+\}\}$/.test(txt)) return fallback;
+      if (txt.includes("&quot;")) {
+        const ta = document.createElement("textarea");
+        ta.innerHTML = txt;
+        txt = ta.value;
+      }
+      try {
+        return JSON.parse(txt);
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    const CONFIG = readDatasetConfig();
+    const HOURS = (() => {
+      const h = readJsonScript("data-hours", DEFAULT_HOURS);
+      return (h && typeof h === "object" && !Array.isArray(h)) ? h : DEFAULT_HOURS;
+    })();
+    const VEHICLE_CLASSES = (() => {
+      const c = readJsonScript("data-classes", DEFAULT_CLASSES);
+      return (Array.isArray(c) && c.length > 0) ? c : DEFAULT_CLASSES;
+    })();
+    const SERVICES = (() => {
+      const s = readJsonScript("data-services", DEFAULT_SERVICES);
+      return (Array.isArray(s) && s.length > 0) ? s : DEFAULT_SERVICES;
+    })();
+
+    const STORAGE_KEY = "wash_rechner_v2";
+
+    const state = {
+      classIndex: 0,
+      services: SERVICES[0] ? [SERVICES[0].id] : [],
+      name: "",
+      phone: "",
+      model: "",
+      date: "",
+      time: "Flexibel (Mo–Sa)"
+    };
+
+    let toastTimer = null;
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function formatEuro(num) {
+      return Math.round(num).toLocaleString("de-DE") + " €";
+    }
+
+    function showToast(message) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = message;
+      el.classList.add("is-visible");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove("is-visible");
+      }, 3200);
+    }
+
+    function initMeisterVisibility() {
+      document.querySelectorAll("[data-meister-el]").forEach((el) => {
+        if (CONFIG.meister) el.removeAttribute("hidden");
+        else el.setAttribute("hidden", "");
+      });
+    }
+
+    function initWhatsAppVisibility() {
+      const hasWa = Boolean(CONFIG.wa);
+      const mobileBar = document.getElementById("mobile-sticky-bar");
+
+      if (!hasWa) {
+        document.querySelectorAll("[data-wa-el]").forEach((el) => {
+          el.setAttribute("hidden", "");
+          if (el.tagName === "A") el.removeAttribute("href");
+        });
+        const callBooking = document.getElementById("btn-call-booking");
+        if (callBooking) {
+          callBooking.classList.remove("btn-secondary");
+          callBooking.classList.add("btn-primary");
+        }
+        if (mobileBar) mobileBar.classList.add("is-no-wa");
+        return;
+      }
+
+      const quickMsg = encodeURIComponent(`Hallo ${CONFIG.name}-Team, ich habe eine kurze Frage zur Fahrzeugwäsche.`);
+      document.querySelectorAll("[data-wa-quick]").forEach((el) => {
+        el.setAttribute("href", `https://wa.me/${CONFIG.wa}?text=${quickMsg}`);
+      });
+
+      const aboMsg = encodeURIComponent(`Hallo ${CONFIG.name}-Team, ich interessiere mich für Ihr Wasch-Abo / Ihre Waschkarte.`);
+      document.querySelectorAll("[data-wa-abo]").forEach((el) => {
+        el.setAttribute("href", `https://wa.me/${CONFIG.wa}?text=${aboMsg}`);
+      });
+
+      const gutscheinMsg = encodeURIComponent(`Hallo ${CONFIG.name}-Team, ich möchte einen Wasch- oder Pflegegutschein anfragen.`);
+      document.querySelectorAll("[data-wa-gutschein]").forEach((el) => {
+        el.setAttribute("href", `https://wa.me/${CONFIG.wa}?text=${gutscheinMsg}`);
+      });
+
+      const b2bMsg = encodeURIComponent(`Hallo ${CONFIG.name}-Team, wir möchten Konditionen für Firmenfahrzeuge / unseren Fuhrpark anfragen.`);
+      document.querySelectorAll("[data-wa-b2b]").forEach((el) => {
+        el.setAttribute("href", `https://wa.me/${CONFIG.wa}?text=${b2bMsg}`);
+      });
+    }
+
+    function renderHighlights() {
+      const items = CONFIG.highlights
+        .split("|")
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+      const grid = document.getElementById("highlights-grid");
+      if (grid && items.length > 0) {
+        grid.innerHTML = items.map((text) => `
+          <div class="card highlight-card">
+            <span class="highlight-icon" aria-hidden="true">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <div>
+              <strong class="highlight-title">${escapeHtml(text)}</strong>
+              <span class="highlight-sub">Aus Kundenrückmeldungen bei Google</span>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      const aboutList = document.getElementById("about-highlights");
+      if (aboutList && items.length > 0) {
+        aboutList.innerHTML = items.map((text) => `
+          <li>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>${escapeHtml(text)}</span>
+          </li>
+        `).join("");
+      }
+    }
+
+    function parseHourMinutes(val) {
+      if (typeof val === "number" && !Number.isNaN(val)) {
+        const hrs = Math.floor(val);
+        const mins = Math.round((val - hrs) * 60);
+        return hrs * 60 + mins;
+      }
+      if (typeof val === "string") {
+        const m = val.match(/^(\d{1,2})(?::(\d{2}))?$/);
+        if (m) return Number(m[1]) * 60 + Number(m[2] || 0);
+      }
+      return null;
+    }
+
+    function formatMinutes(totalMins) {
+      const h = String(Math.floor(totalMins / 60)).padStart(2, "0");
+      const m = String(totalMins % 60).padStart(2, "0");
+      return `${h}:${m}`;
+    }
+
+    function getDayWindow(dayNum) {
+      const entry = HOURS[String(dayNum)];
+      if (!Array.isArray(entry) || entry.length < 2) return null;
+      const start = parseHourMinutes(entry[0]);
+      const end = parseHourMinutes(entry[1]);
+      if (start === null || end === null || end <= start) return null;
+      return { start, end };
+    }
+
+    function updateOpenStatus() {
+      const dayNamesShort = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+      const dayNamesFull = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+
+      const now = new Date();
+      const today = now.getDay();
+      const minsNow = now.getHours() * 60 + now.getMinutes();
+
+      let isOpen = false;
+      let statusText = "Öffnungszeiten auf Anfrage";
+      const todayWin = getDayWindow(today);
+
+      if (todayWin && minsNow >= todayWin.start && minsNow < todayWin.end) {
+        isOpen = true;
+        statusText = `Jetzt geöffnet bis ${formatMinutes(todayWin.end)} Uhr`;
+      } else if (todayWin && minsNow < todayWin.start) {
+        statusText = `Öffnet heute um ${formatMinutes(todayWin.start)} Uhr`;
+      } else {
+        for (let offset = 1; offset <= 7; offset++) {
+          const nextDay = (today + offset) % 7;
+          const nextWin = getDayWindow(nextDay);
+          if (nextWin) {
+            const label = offset === 1 ? "morgen" : dayNamesShort[nextDay];
+            statusText = `Geschlossen · Öffnet ${label} um ${formatMinutes(nextWin.start)} Uhr`;
+            break;
+          }
+        }
+      }
+
+      [
+        ["hero-status-text", "hero-status-dot"],
+        ["anfahrt-status-text", "anfahrt-status-dot"]
+      ].forEach(([textId, dotId]) => {
+        const t = document.getElementById(textId);
+        const d = document.getElementById(dotId);
+        if (t) t.textContent = statusText;
+        if (d) d.classList.toggle("is-open", isOpen);
+      });
+
+      const tbody = document.getElementById("hours-table-body");
+      if (tbody) {
+        const order = [1, 2, 3, 4, 5, 6, 0];
+        tbody.innerHTML = order.map((dayNum) => {
+          const win = getDayWindow(dayNum);
+          const hoursStr = win
+            ? `${formatMinutes(win.start)} – ${formatMinutes(win.end)} Uhr`
+            : "Geschlossen";
+          const isToday = dayNum === today;
+          return `<tr class="${isToday ? "is-today" : ""}">
+            <td>${dayNamesFull[dayNum]}</td>
+            <td class="tabular">${hoursStr}</td>
+          </tr>`;
+        }).join("");
+      }
+    }
+
+    function getServicePrice(svc, classIdx) {
+      if (Array.isArray(svc.prices) && svc.prices.length > 0) {
+        const idx = Math.max(0, Math.min(svc.prices.length - 1, classIdx));
+        const val = Number(svc.prices[idx]);
+        return Number.isNaN(val) ? 0 : val;
+      }
+      if (typeof svc.price === "number" && !Number.isNaN(svc.price)) {
+        return svc.price;
+      }
+      return 0;
+    }
+
+    function renderServiceCards() {
+      const container = document.getElementById("services-cards");
+      if (!container) return;
+
+      container.innerHTML = SERVICES.map((svc) => {
+        const basePrice = getServicePrice(svc, 0);
+        return `<article class="card service-card">
+          <div>
+            <div class="service-card-top">
+              <span class="service-icon-box" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+              </span>
+              <span class="service-price-pill tabular">ab ${formatEuro(basePrice)}</span>
+            </div>
+            <h3 class="service-title">${escapeHtml(svc.name)}</h3>
+            <p class="service-desc">${escapeHtml(svc.desc || "")}</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm js-add-service" data-service-id="${escapeHtml(svc.id)}">
+            <span>Im Rechner wählen</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </article>`;
+      }).join("");
+    }
+
+    function renderPriceTable() {
+      const thead = document.getElementById("price-table-head");
+      const tbody = document.getElementById("price-table-body");
+      if (!thead || !tbody) return;
+
+      const classCols = VEHICLE_CLASSES.map((c) => `
+        <th>
+          ${escapeHtml(c.name)}
+          <span class="pt-sub">${escapeHtml(c.ex || "")}</span>
+        </th>
+      `).join("");
+
+      thead.innerHTML = `<tr>
+        <th>Programm / Leistung</th>
+        ${classCols}
+      </tr>`;
+
+      tbody.innerHTML = SERVICES.map((svc) => {
+        const priceCells = VEHICLE_CLASSES.map((c, idx) => {
+          const val = getServicePrice(svc, idx);
+          const shortCls = c.name.split("/")[0].trim();
+          return `<td class="pt-price tabular"><span class="pt-mobile-cls">${escapeHtml(shortCls)}</span><span class="pt-price-val">ab ${formatEuro(val)}</span></td>`;
+        }).join("");
+
+        return `<tr>
+          <td>
+            <span class="pt-service-name">${escapeHtml(svc.name)}</span>
+            <span class="pt-service-desc">${escapeHtml(svc.desc || "")}</span>
+          </td>
+          ${priceCells}
+        </tr>`;
+      }).join("");
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== "object") return;
+        if (typeof parsed.classIndex === "number" && parsed.classIndex >= 0 && parsed.classIndex < VEHICLE_CLASSES.length) {
+          state.classIndex = parsed.classIndex;
+        }
+        if (Array.isArray(parsed.services)) {
+          state.services = parsed.services.filter((id) => SERVICES.some((s) => s.id === id));
+        }
+        if (typeof parsed.name === "string") state.name = parsed.name;
+        if (typeof parsed.phone === "string") state.phone = parsed.phone;
+        if (typeof parsed.model === "string") state.model = parsed.model;
+        if (typeof parsed.date === "string") state.date = parsed.date;
+        if (typeof parsed.time === "string") state.time = parsed.time;
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function calculateEstimate() {
+      const cls = VEHICLE_CLASSES[state.classIndex] || VEHICLE_CLASSES[0];
+      const selectedServices = SERVICES.filter((s) => state.services.includes(s.id));
+      const subtotal = selectedServices.reduce((sum, s) => sum + getServicePrice(s, state.classIndex), 0);
+      const minPrice = Math.round(subtotal * 0.9);
+      const maxPrice = Math.round(subtotal * 1.1);
+      return { cls, selectedServices, subtotal, minPrice, maxPrice };
+    }
+
+    function renderCalculator() {
+      const classContainer = document.getElementById("calc-classes");
+      if (classContainer) {
+        classContainer.innerHTML = VEHICLE_CLASSES.map((c, idx) => {
+          const active = idx === state.classIndex;
+          return `<button type="button" class="class-btn${active ? " is-active" : ""}" role="radio" aria-checked="${active}" data-class-index="${idx}">
+            <span class="class-btn-name">${escapeHtml(c.name)}</span>
+            <span class="class-btn-ex">${escapeHtml(c.ex || "")}</span>
+          </button>`;
+        }).join("");
+      }
+
+      const svcContainer = document.getElementById("calc-services");
+      if (svcContainer) {
+        svcContainer.innerHTML = SERVICES.map((s) => {
+          const active = state.services.includes(s.id);
+          const price = getServicePrice(s, state.classIndex);
+          return `<button type="button" class="service-chip${active ? " is-active" : ""}" aria-pressed="${active}" data-service-id="${escapeHtml(s.id)}">
+            <span class="chip-left">
+              <span class="chip-check" aria-hidden="true">
+                ${active ? '<svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>' : ""}
+              </span>
+              <span class="chip-title">${escapeHtml(s.name)}</span>
+            </span>
+            <span class="chip-price tabular">ab ${formatEuro(price)}</span>
+          </button>`;
+        }).join("");
+      }
+
+      const calc = calculateEstimate();
+      const totalEl = document.getElementById("calc-total");
+      const sublineEl = document.getElementById("calc-subline");
+      const listEl = document.getElementById("calc-summary-list");
+
+      if (totalEl && sublineEl) {
+        if (calc.selectedServices.length === 0) {
+          totalEl.textContent = "0 €";
+          sublineEl.textContent = "Bitte mindestens ein Programm wählen · Beispielpreise";
+        } else {
+          totalEl.textContent = calc.minPrice === calc.maxPrice
+            ? `ca. ${formatEuro(calc.minPrice)}`
+            : `ca. ${calc.minPrice.toLocaleString("de-DE")} – ${formatEuro(calc.maxPrice)}`;
+          sublineEl.textContent = "Beispielpreise – Sie legen Ihre Preise fest";
+        }
+      }
+
+      if (listEl) {
+        const items = [];
+        items.push(`<li><span>Fahrzeugklasse</span><strong>${escapeHtml(calc.cls.name)}</strong></li>`);
+        if (calc.selectedServices.length === 0) {
+          items.push(`<li><span>Programme</span><strong>Noch keine Auswahl</strong></li>`);
+        } else {
+          calc.selectedServices.forEach((s) => {
+            const price = getServicePrice(s, state.classIndex);
+            items.push(`<li><span>${escapeHtml(s.name)}</span><strong class="tabular">ab ${formatEuro(price)}</strong></li>`);
+          });
+        }
+        listEl.innerHTML = items.join("");
+      }
+    }
+
+    function toLocalDateStr(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function validateDateHint(warningMessage) {
+      const dateInput = document.getElementById("f-date");
+      const hint = document.getElementById("f-date-hint");
+      if (!dateInput || !hint) return;
+      if (warningMessage) {
+        hint.textContent = warningMessage;
+        hint.className = "field-hint is-warn";
+        return;
+      }
+      if (!dateInput.value) {
+        hint.textContent = "Frühestens ab morgen (ohne Sonntage)";
+        hint.className = "field-hint";
+        return;
+      }
+      const chosen = new Date(dateInput.value + "T12:00:00");
+      if (chosen.getDay() === 0) {
+        dateInput.value = "";
+        state.date = "";
+        hint.textContent = "Sonntags geschlossen – bitte Mo–Sa wählen.";
+        hint.className = "field-hint is-warn";
+      } else {
+        hint.textContent = "Wunschtermin vorgemerkt";
+        hint.className = "field-hint";
+      }
+    }
+
+    function syncInputsFromState() {
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+      const dateInput = document.getElementById("f-date");
+      const timeInput = document.getElementById("f-time");
+
+      if (nameInput) nameInput.value = state.name;
+      if (phoneInput) phoneInput.value = state.phone;
+      if (modelInput) modelInput.value = state.model;
+      if (timeInput && Array.from(timeInput.options).some((o) => o.value === state.time)) {
+        timeInput.value = state.time;
+      }
+
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setHours(12, 0, 0, 0);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        const minStr = toLocalDateStr(tomorrow);
+        dateInput.min = minStr;
+
+        const storedIsValid = Boolean(
+          state.date &&
+          state.date >= minStr &&
+          new Date(state.date + "T12:00:00").getDay() !== 0
+        );
+        if (storedIsValid) {
+          dateInput.value = state.date;
+        } else {
+          dateInput.value = "";
+          state.date = "";
+        }
+        validateDateHint();
+      }
+    }
+
+    function validateForm() {
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const feedback = document.getElementById("form-feedback");
+
+      const nameVal = (nameInput ? nameInput.value : "").trim();
+      const phoneVal = (phoneInput ? phoneInput.value : "").trim();
+
+      const nameBad = nameVal.length < 2;
+      const phoneBad = phoneVal.replace(/[^0-9+]/g, "").length < 6;
+
+      if (nameInput) nameInput.classList.toggle("is-invalid", nameBad);
+      if (phoneInput) phoneInput.classList.toggle("is-invalid", phoneBad);
+
+      if (nameBad || phoneBad) {
+        if (feedback) {
+          feedback.textContent = "Bitte geben Sie Ihren Namen und Ihre Telefonnummer an.";
+        }
+        if (nameBad && nameInput) nameInput.focus();
+        else if (phoneBad && phoneInput) phoneInput.focus();
+        return false;
+      }
+
+      if (feedback) feedback.textContent = "";
+      return true;
+    }
+
+    function buildInquiryMessage() {
+      const calc = calculateEstimate();
+      const lines = [
+        `Hallo ${CONFIG.name}-Team, ich möchte einen Wasch-/Pflegetermin anfragen:`,
+        "",
+        `Fahrzeugklasse: ${calc.cls.name}`
+      ];
+
+      if (state.model.trim()) {
+        lines.push(`Fahrzeug: ${state.model.trim()}`);
+      }
+
+      if (calc.selectedServices.length > 0) {
+        const svcLines = calc.selectedServices.map((s) => {
+          const price = getServicePrice(s, state.classIndex);
+          return `- ${s.name} (ab ${formatEuro(price)})`;
+        });
+        lines.push(`Gewählte Programme:\n${svcLines.join("\n")}`);
+        const rangeText = calc.minPrice === calc.maxPrice
+          ? `ca. ${formatEuro(calc.minPrice)}`
+          : `ca. ${calc.minPrice.toLocaleString("de-DE")} – ${formatEuro(calc.maxPrice)}`;
+        lines.push(`Preisrahmen: ${rangeText}`);
+      } else {
+        lines.push("Gewählte Programme: Beratung vor Ort");
+      }
+
+      if (state.date) {
+        const [y, m, d] = state.date.split("-");
+        lines.push(`Wunschdatum: ${d}.${m}.${y}`);
+      }
+      if (state.time) {
+        lines.push(`Wunschzeit: ${state.time}`);
+      }
+
+      lines.push(`Name: ${state.name.trim()}`);
+      lines.push(`Telefon: ${state.phone.trim()}`);
+
+      return lines.join("\n");
+    }
+
+    function initBeforeAfterSlider() {
+      const frame = document.getElementById("ba-frame");
+      const beforeWrap = document.getElementById("ba-before-wrap");
+      const divider = document.getElementById("ba-divider");
+      const range = document.getElementById("ba-range");
+      if (!frame || !beforeWrap || !divider || !range) return;
+
+      function setPosition(pct) {
+        const clamped = Math.max(0, Math.min(100, Number(pct)));
+        beforeWrap.style.clipPath = `inset(0 ${100 - clamped}% 0 0)`;
+        divider.style.left = `${clamped}%`;
+        range.value = String(Math.round(clamped));
+      }
+
+      function updateFromClientX(clientX) {
+        const rect = frame.getBoundingClientRect();
+        if (!rect.width) return;
+        const pct = ((clientX - rect.left) / rect.width) * 100;
+        setPosition(pct);
+      }
+
+      let dragging = false;
+      range.addEventListener("input", (e) => setPosition(e.target.value));
+      range.addEventListener("pointerdown", (e) => {
+        dragging = true;
+        updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointermove", (e) => {
+        if (dragging) updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointerup", () => { dragging = false; });
+      window.addEventListener("pointercancel", () => { dragging = false; });
+
+      setPosition(50);
+    }
+
+    function initPreviewChip() {
+      const chip = document.getElementById("preview-chip");
+      const closeBtn = document.getElementById("preview-chip-close");
+      if (!chip || !closeBtn) return;
+      closeBtn.addEventListener("click", () => {
+        chip.setAttribute("hidden", "");
+      });
+    }
+
+    function initLegalModal() {
+      const modal = document.getElementById("legal-modal");
+      const titleEl = document.getElementById("legal-modal-title");
+      const bodyEl = document.getElementById("legal-modal-body");
+      const closeBtn = document.getElementById("legal-modal-close");
+      if (!modal || !titleEl || !bodyEl) return;
+
+      const legalTexts = {
+        impressum: {
+          title: "Impressum",
+          html: `<p><strong>Platzhalter — Angaben des Inhabers</strong></p>
+            <p>${escapeHtml(CONFIG.name)} · ${escapeHtml(CONFIG.category)}<br>${escapeHtml(CONFIG.street)}<br>${escapeHtml(CONFIG.city)}<br>Telefon: ${escapeHtml(CONFIG.phone)}</p>
+            <p>Hinweis: Dies ist ein unverbindlicher Website-Entwurf. Bei Live-Schaltung werden hier vollständiger Firmenname, Inhaber/Geschäftsführer, E-Mail-Adresse und USt-IdNr. eingetragen.</p>`
+        },
+        datenschutz: {
+          title: "Datenschutz",
+          html: `<p><strong>Platzhalter — Angaben des Inhabers</strong></p>
+            <p>Dieser Entwurf lädt keine externen Schriftarten, keine Tracking-Skripte und keine eingebetteten Karten-iframes. Eingaben im Preisrechner werden nur lokal im Browser (localStorage) zwischengespeichert.</p>
+            <p>Erst beim Klick auf „Per WhatsApp anfragen“ oder „Route planen“ öffnen Sie einen externen Dienst.</p>`
+        }
+      };
+
+      document.querySelectorAll("[data-legal]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.getAttribute("data-legal");
+          const item = legalTexts[key] || legalTexts.impressum;
+          titleEl.textContent = item.title;
+          bodyEl.innerHTML = item.html;
+          if (typeof modal.showModal === "function") modal.showModal();
+          else modal.setAttribute("open", "");
+        });
+      });
+
+      if (closeBtn) {
+        closeBtn.addEventListener("click", () => {
+          if (typeof modal.close === "function") modal.close();
+          else modal.removeAttribute("open");
+        });
+      }
+
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          if (typeof modal.close === "function") modal.close();
+          else modal.removeAttribute("open");
+        }
+      });
+    }
+
+    function bindEvents() {
+      const classContainer = document.getElementById("calc-classes");
+      const svcContainer = document.getElementById("calc-services");
+      const resetBtn = document.getElementById("calc-reset");
+
+      if (classContainer) {
+        classContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-class-index]");
+          if (!btn) return;
+          state.classIndex = Number(btn.getAttribute("data-class-index")) || 0;
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (svcContainer) {
+        svcContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-service-id]");
+          if (!btn) return;
+          const id = btn.getAttribute("data-service-id");
+          const idx = state.services.indexOf(id);
+          if (idx >= 0) state.services.splice(idx, 1);
+          else state.services.push(id);
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          state.classIndex = 0;
+          state.services = [];
+          saveState();
+          renderCalculator();
+          showToast("Auswahl zurückgesetzt");
+        });
+      }
+
+      document.addEventListener("click", (e) => {
+        const btn = e.target.closest(".js-add-service");
+        if (!btn) return;
+        const id = btn.getAttribute("data-service-id");
+        if (id && SERVICES.some((s) => s.id === id) && !state.services.includes(id)) {
+          state.services.push(id);
+        }
+        saveState();
+        renderCalculator();
+        const target = document.getElementById("rechner");
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        showToast("Programm im Rechner ausgewählt");
+      });
+
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+      const dateInput = document.getElementById("f-date");
+      const timeInput = document.getElementById("f-time");
+
+      if (nameInput) {
+        nameInput.addEventListener("input", () => {
+          state.name = nameInput.value;
+          nameInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (phoneInput) {
+        phoneInput.addEventListener("input", () => {
+          state.phone = phoneInput.value;
+          phoneInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (modelInput) {
+        modelInput.addEventListener("input", () => {
+          state.model = modelInput.value;
+          saveState();
+        });
+      }
+      if (timeInput) {
+        timeInput.addEventListener("change", () => {
+          state.time = timeInput.value;
+          saveState();
+        });
+      }
+      if (dateInput) {
+        dateInput.addEventListener("change", () => {
+          const val = dateInput.value;
+          const minStr = dateInput.min || "";
+          if (!val) {
+            state.date = "";
+            validateDateHint();
+            saveState();
+            return;
+          }
+          if (minStr && val < minStr) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Frühestens ab morgen – bitte Datum ab morgen wählen.");
+            saveState();
+            return;
+          }
+          const chosen = new Date(val + "T12:00:00");
+          if (chosen.getDay() === 0) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Sonntags geschlossen – bitte Mo–Sa wählen.");
+            saveState();
+            return;
+          }
+          state.date = val;
+          validateDateHint();
+          saveState();
+        });
+      }
+
+      const btnWa = document.getElementById("btn-whatsapp");
+      if (btnWa) {
+        btnWa.addEventListener("click", () => {
+          if (!CONFIG.wa) return;
+          if (!validateForm()) return;
+          const msg = buildInquiryMessage();
+          const url = `https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(msg)}`;
+          window.open(url, "_blank", "noopener");
+        });
+      }
+    }
+
+    function syncHeaderOffset() {
+      const header = document.querySelector(".site-header");
+      if (!header) return;
+      document.documentElement.style.setProperty("--header-offset", `${header.offsetHeight + 12}px`);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      syncHeaderOffset();
+      window.addEventListener("resize", syncHeaderOffset);
+      initMeisterVisibility();
+      initWhatsAppVisibility();
+      renderHighlights();
+      updateOpenStatus();
+      renderServiceCards();
+      renderPriceTable();
+      loadState();
+      syncInputsFromState();
+      renderCalculator();
+      bindEvents();
+      initBeforeAfterSlider();
+      initPreviewChip();
+      initLegalModal();
+      setInterval(updateOpenStatus, 60000);
+    });
+  </script>
+<style id="sf-post">.preview-chip{position:static!important;display:inline-flex!important;margin:0 0 12px!important;box-shadow:none!important;max-width:100%!important;font-size:12.5px!important;z-index:auto!important}.preview-chip-close{display:none!important}.sf-hide{display:none!important}</style>
+<script id="sf-post-js">(function(){function run(){
+var c=document.querySelector('.preview-chip'),h=document.querySelector('.hero h1');
+if(c&&h){var box=h.closest('.hero-copy')||h.parentNode;box.insertBefore(c,box.firstChild);}
+if(false){
+ var st=document.getElementById('hero-status-text');if(st){var p=st.closest('[id*=status-pill],[class*=status],[class*=pill]')||st.parentNode;p.classList.add('sf-hide');}
+ document.querySelectorAll('span,small,div,p').forEach(function(e){if(e.children.length<3&&/^(Jetzt geöffnet|Geschlossen ·|Öffnet (heute|morgen))/.test((e.textContent||'').trim()))e.classList.add('sf-hide');});
+ document.querySelectorAll('tbody').forEach(function(tb){if(/Montag|Dienstag/.test(tb.textContent)){tb.innerHTML='<tr><td colspan="2">Öffnungszeiten auf Anfrage – rufen Sie uns kurz an.</td></tr>';}});
+}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,0)});else setTimeout(run,0);})();</script>
+</body>
+</html>

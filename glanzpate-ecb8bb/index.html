@@ -1,0 +1,3158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>Glanzpate · Autowäsche · Koblenz</title>
+  <meta name="description" content="Glanzpate — Autowäsche · Koblenz in Koblenz. Der Autopflege-Spezialist in Koblenz sorgt für spiegelnden Lackglanz und überzeugt mit schnellem sowie freundlichem Service.">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("./fonts/inter.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --brand: #2B2D31;
+      --brand-ink: #FFFFFF;
+      --accent: #B8893B;
+      --accent-hover: #C89B4B;
+      --accent-ink: #1A1A1A;
+      --accent-text: #8A6424;
+      --tint: #F7F1E6;
+      --bg-page: #FFFFFF;
+      --bg-soft: #FAF8F5;
+      --surface: #FFFFFF;
+      --border: #E6E1D6;
+      --border-strong: #D4CCB9;
+      --text-primary: #2B2D31;
+      --text-secondary: #585C63;
+      --text-muted: #6C7078;
+      --success: #16A34A;
+      --success-bg: #ECFDF3;
+      --success-text: #166534;
+      --danger: #B91C1C;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 3px rgba(43, 45, 49, 0.06);
+      --shadow-md: 0 8px 24px rgba(43, 45, 49, 0.07);
+      --container-max: 1180px;
+      --header-offset: 76px;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--header-offset);
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    section[id] {
+      scroll-margin-top: var(--header-offset);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: clip;
+      padding-bottom: calc(74px + env(safe-area-inset-bottom));
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-text);
+      outline-offset: 2px;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--brand);
+      font-family: var(--font-sans);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 28px;
+      }
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      stroke-width: 1.85;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon-sm {
+      width: 15px;
+      height: 15px;
+    }
+
+    .icon-star {
+      fill: var(--accent);
+      stroke: var(--accent);
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 64px;
+      padding-block: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .brand-mark {
+      display: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--brand);
+      color: var(--accent);
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 420px) {
+      .brand-mark {
+        display: grid;
+      }
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 15px;
+      line-height: 1.2;
+      font-weight: 700;
+      color: var(--brand);
+      letter-spacing: -0.01em;
+      overflow-wrap: break-word;
+      word-break: normal;
+    }
+
+    .brand-sub {
+      display: none;
+      font-size: 12px;
+      line-height: 1.3;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    @media (min-width: 768px) {
+      .brand-name {
+        font-size: 16px;
+      }
+      .brand-sub {
+        display: block;
+      }
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 4px;
+    }
+
+    @media (min-width: 960px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+
+    .header-nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .header-nav-link:hover {
+      background-color: var(--bg-soft);
+      color: var(--brand);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .header-call-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 44px;
+      height: 44px;
+      border-radius: 9999px;
+      background-color: var(--tint);
+      border: 1px solid #E5D4B3;
+      color: var(--brand);
+      font-size: 14px;
+      font-weight: 600;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .header-call-btn:hover {
+      background-color: #EFE4CE;
+      border-color: var(--accent);
+    }
+
+    .header-call-label {
+      display: none;
+    }
+
+    @media (max-width: 767px) {
+      .header-cta {
+        display: none;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .header-call-btn {
+        width: auto;
+        height: 42px;
+        padding: 0 14px;
+        border-radius: 10px;
+      }
+      .header-call-label {
+        display: inline;
+      }
+      .header-cta {
+        display: inline-flex;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.2;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-sm {
+      min-height: 42px;
+      padding: 9px 15px;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--brand);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-soft);
+      border-color: var(--brand);
+    }
+
+    .btn-tint {
+      background-color: var(--tint);
+      color: var(--accent-text);
+      border-color: #E5D4B3;
+    }
+
+    .btn-tint:hover {
+      background-color: #EFE4CE;
+      border-color: var(--accent);
+    }
+
+    .header-actions .header-cta {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .header-actions .header-cta {
+        display: inline-flex;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      background-color: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+      padding-block: 24px 36px;
+    }
+
+    @media (min-width: 960px) {
+      .hero {
+        padding-block: 52px 60px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+        gap: 44px;
+      }
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      background-color: var(--tint);
+      border: 1px solid #E5D4B3;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent-text);
+      line-height: 1.3;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      line-height: 1.3;
+    }
+
+    .status-pill.is-open {
+      background-color: var(--success-bg);
+      border-color: #BCE8CC;
+      color: var(--success-text);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #9CA3AF;
+      flex-shrink: 0;
+    }
+
+    .status-pill.is-open .status-dot {
+      background-color: var(--success);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 1.45rem + 2.4vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--brand);
+      margin-bottom: 14px;
+      overflow-wrap: break-word;
+      word-break: normal;
+    }
+
+    .hero-accent {
+      margin: 0 0 22px;
+      font-size: clamp(15.5px, 1.8vw, 17.5px);
+      line-height: 1.6;
+      color: var(--text-secondary);
+      max-width: 580px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      width: 100%;
+      margin-bottom: 18px;
+    }
+
+    .hero-ctas .btn {
+      flex: 1 1 160px;
+    }
+
+    @media (min-width: 520px) {
+      .hero-ctas {
+        width: auto;
+      }
+      .hero-ctas .btn {
+        flex: 0 0 auto;
+      }
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      width: 100%;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .trust-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .meister-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background-color: var(--brand);
+      color: var(--brand-ink);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hero-media {
+      margin: 0;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background-color: var(--bg-soft);
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 9;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .hero-pillar {
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 10px;
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--brand);
+      line-height: 1.3;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: 48px;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--bg-page);
+    }
+
+    .section-soft {
+      background-color: var(--bg-soft);
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding-block: 68px;
+      }
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 28px;
+      max-width: 720px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent-text);
+      line-height: 1.3;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      color: var(--brand);
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 960px) {
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+      }
+    }
+
+    .service-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .service-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .service-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--tint);
+      border: 1px solid #E5D4B3;
+      color: var(--accent-text);
+      display: grid;
+      place-items: center;
+    }
+
+    .service-price-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 9999px;
+      background-color: var(--tint);
+      color: var(--accent-text);
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .service-title {
+      font-size: 18px;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    .service-desc {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .service-btn {
+      width: 100%;
+      justify-content: space-between;
+      padding-inline: 14px;
+    }
+
+    /* Price List Table */
+    .price-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .price-table thead {
+      display: none;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .price-table th {
+      text-align: left;
+      padding: 14px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brand);
+    }
+
+    .price-table th:not(:first-child) {
+      text-align: right;
+    }
+
+    .price-table tbody tr {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px 10px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .price-table tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    .price-table td {
+      padding: 0;
+      border: none;
+      font-size: 14.5px;
+    }
+
+    .price-table td.price-name-cell {
+      grid-column: 1 / -1;
+      font-weight: 700;
+      color: var(--brand);
+      margin-bottom: 4px;
+    }
+
+    .price-name-sub {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--text-secondary);
+    }
+
+    .price-val-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      background-color: var(--bg-soft);
+      border-radius: var(--radius-sm);
+      padding: 6px 8px;
+    }
+
+    .price-class-mobile {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .price-num {
+      font-weight: 700;
+      color: var(--brand);
+    }
+
+    @media (min-width: 720px) {
+      .price-table thead {
+        display: table-header-group;
+      }
+      .price-table tbody tr {
+        display: table-row;
+        padding: 0;
+      }
+      .price-table td {
+        padding: 15px 18px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: middle;
+      }
+      .price-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+      .price-table td.price-name-cell {
+        margin-bottom: 0;
+      }
+      .price-val-cell {
+        display: table-cell;
+        background-color: transparent;
+        border-radius: 0;
+        padding: 15px 18px;
+        text-align: right;
+      }
+      .price-class-mobile {
+        display: none;
+      }
+    }
+
+    .price-footnote {
+      margin: 14px 0 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Calculator & Booking */
+    .calc-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .calc-layout {
+        grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+        gap: 24px;
+      }
+    }
+
+    .panel {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 768px) {
+      .panel {
+        padding: 26px;
+      }
+    }
+
+    .panel-title {
+      font-size: 19px;
+      margin-bottom: 14px;
+    }
+
+    .calc-step-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--brand);
+      margin-bottom: 10px;
+    }
+
+    .class-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    @media (min-width: 540px) {
+      .class-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .class-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3px;
+      padding: 12px 13px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-page);
+      color: var(--brand);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .class-btn:hover {
+      background-color: var(--bg-soft);
+    }
+
+    .class-btn.is-active {
+      background-color: var(--tint);
+      border-color: var(--accent);
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+
+    .class-btn-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .class-btn-ex {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.35;
+    }
+
+    .calc-services-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .service-chip {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background-color: var(--bg-page);
+      color: var(--brand);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .service-chip:hover {
+      background-color: var(--bg-soft);
+    }
+
+    .service-chip.is-active {
+      background-color: var(--tint);
+      border-color: var(--accent);
+    }
+
+    .chip-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .chip-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 1.5px solid var(--border-strong);
+      background-color: var(--surface);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: var(--accent-ink);
+    }
+
+    .service-chip.is-active .chip-check {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .chip-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .chip-price {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--accent-text);
+      flex-shrink: 0;
+    }
+
+    .calc-result-box {
+      background-color: var(--tint);
+      border: 1px solid #E5D4B3;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .calc-result-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent-text);
+      margin-bottom: 2px;
+    }
+
+    .calc-total {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--brand);
+      letter-spacing: -0.02em;
+    }
+
+    .calc-subline {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .calc-summary-list {
+      list-style: none;
+      margin: 0 0 18px;
+      padding: 12px 14px;
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+    }
+
+    .calc-summary-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      color: var(--text-secondary);
+    }
+
+    .calc-summary-list strong {
+      color: var(--brand);
+      text-align: right;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 540px) {
+      .form-grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface);
+      color: var(--brand);
+      font-size: 15px;
+    }
+
+    .field input.is-invalid {
+      border-color: var(--danger);
+      background-color: #FEF2F2;
+    }
+
+    .field-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .field-hint.is-warn {
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    .form-feedback {
+      margin: 0 0 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--danger);
+    }
+
+    .form-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-note {
+      margin: 10px 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Before / After */
+    .ba-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .ba-layout {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+        gap: 32px;
+      }
+    }
+
+    .ba-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      background-color: var(--brand);
+      user-select: none;
+      touch-action: pan-y;
+    }
+
+    .ba-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .ba-before-wrap {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 50% 0 0);
+      pointer-events: none;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 12px;
+      padding: 5px 11px;
+      border-radius: 9999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      z-index: 3;
+      pointer-events: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .ba-label-before {
+      left: 12px;
+      background-color: rgba(255, 255, 255, 0.94);
+      color: var(--brand);
+    }
+
+    .ba-label-after {
+      right: 12px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background-color: #FFFFFF;
+      transform: translateX(-50%);
+      z-index: 4;
+      pointer-events: none;
+      box-shadow: 0 0 0 1px rgba(43, 45, 49, 0.25);
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border: 2px solid #FFFFFF;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+      pointer-events: none;
+    }
+
+    .ba-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 5;
+      touch-action: none;
+    }
+
+    .ba-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .ba-step-card {
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .ba-step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      background-color: var(--tint);
+      border: 1px solid #E5D4B3;
+      color: var(--accent-text);
+      font-size: 13px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .ba-step-card h3 {
+      font-size: 16px;
+      margin-bottom: 3px;
+    }
+
+    .ba-step-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .about-grid {
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        gap: 40px;
+      }
+    }
+
+    .about-media {
+      margin: 0;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 9;
+      background-color: var(--surface);
+    }
+
+    .about-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-copy p {
+      margin: 0 0 18px;
+      font-size: 16px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    .about-facts {
+      list-style: none;
+      margin: 0 0 18px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .about-facts li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--brand);
+    }
+
+    .about-check {
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      background-color: var(--tint);
+      color: var(--accent-text);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    /* Google Reviews */
+    .reviews-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 900px) {
+      .reviews-layout {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: 24px;
+      }
+    }
+
+    .rating-card {
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .rating-score-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .rating-big {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--brand);
+      letter-spacing: -0.02em;
+    }
+
+    .rating-meta {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    .highlights-wall {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .highlights-wall {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .highlight-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .highlight-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent-text);
+    }
+
+    .highlight-text {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--brand);
+      line-height: 1.35;
+    }
+
+    .reviews-note {
+      margin: 14px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Hours & Location */
+    .anfahrt-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .anfahrt-grid {
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        gap: 24px;
+      }
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    .hours-table td {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    .hours-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--brand);
+    }
+
+    .hours-table tr.is-today td {
+      color: var(--accent-text);
+      font-weight: 700;
+    }
+
+    .map-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-preview {
+      background-color: #F4F0E8;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .map-preview svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .map-card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .dsgvo-note {
+      display: block;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .map-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 20px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--brand);
+      cursor: pointer;
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      transition: transform 0.2s ease;
+      color: var(--accent-text);
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--brand);
+      color: #ECE9E2;
+      padding-block: 44px 36px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.2fr 0.9fr 0.9fr;
+      }
+    }
+
+    .footer-heading {
+      color: #E3B86A;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .footer-text {
+      margin: 0 0 6px;
+      font-size: 14.5px;
+      color: #D5D2CA;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14.5px;
+      color: #D5D2CA;
+    }
+
+    .footer-links a:hover,
+    .footer-legal-btn:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .footer-legal-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px 20px;
+      font-size: 13px;
+      color: #B9B6AE;
+    }
+
+    /* Floating Preview Chip */
+    .preview-chip {
+      position: fixed;
+      right: 12px;
+      bottom: 14px;
+      z-index: 45;
+      max-width: calc(100vw - 24px);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px 6px 12px;
+      background-color: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(43, 45, 49, 0.12);
+      font-size: 12px;
+      line-height: 1.3;
+      color: var(--text-secondary);
+      transition: bottom 0.2s ease;
+    }
+
+    .preview-chip strong {
+      color: var(--brand);
+      font-weight: 600;
+    }
+
+    .preview-chip-close {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: none;
+      background-color: var(--bg-soft);
+      color: var(--brand);
+      font-size: 15px;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .preview-chip-close:hover {
+      background-color: var(--tint);
+    }
+
+    @media (max-width: 767px) {
+      body.sticky-open .preview-chip {
+        bottom: 76px;
+      }
+    }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 44;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      background-color: #FFFFFF;
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 16px rgba(43, 45, 49, 0.08);
+      transform: translateY(110%);
+      transition: transform 0.2s ease;
+    }
+
+    .mobile-sticky-bar.is-visible {
+      transform: translateY(0);
+    }
+
+    .mobile-sticky-bar.no-wa {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    .sticky-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-soft);
+      color: var(--brand);
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .sticky-btn.is-accent {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* Toast & Dialog */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translate(-50%, 16px);
+      background-color: var(--brand);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 9999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 60;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .legal-dialog {
+      width: min(560px, calc(100vw - 32px));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 0;
+      background-color: var(--surface);
+      color: var(--text-primary);
+      box-shadow: 0 20px 48px rgba(43, 45, 49, 0.22);
+    }
+
+    .legal-dialog::backdrop {
+      background-color: rgba(43, 45, 49, 0.45);
+    }
+
+    .dialog-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dialog-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-soft);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .dialog-body {
+      padding: 20px 22px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .dialog-body p {
+      margin: 0 0 12px;
+    }
+
+    .dialog-body p:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body data-wa="4917621031675">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24">
+            <path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" id="cfg-name">Glanzpate</span>
+          <span class="brand-sub" id="cfg-category">Autowäsche · Koblenz</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Hauptnavigation">
+        <a href="#leistungen" class="header-nav-link">Leistungen</a>
+        <a href="#preise" class="header-nav-link">Preise</a>
+        <a href="#vorher-nachher" class="header-nav-link">Vorher / Nachher</a>
+        <a href="#ueber-uns" class="header-nav-link">Über uns</a>
+        <a href="#anfahrt" class="header-nav-link">Anfahrt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+4917621031675" class="header-call-btn" aria-label="Anrufen: +49 (0)176 21031675">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="header-call-label tabular">+49 (0)176 21031675</span>
+        </a>
+        <a href="#rechner" class="btn btn-primary btn-sm header-cta">Termin anfragen</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-meta-row">
+              <span class="hero-kicker">Autowäsche · Koblenz</span>
+              <span class="status-pill" id="hero-status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="hero-status-text">Öffnungszeiten laden</span>
+              </span>
+            </div>
+
+            <h1>Fahrzeugpflege mit Liebe zum Detail in Koblenz</h1>
+
+            <p class="hero-accent">Der Autopflege-Spezialist in Koblenz sorgt für spiegelnden Lackglanz und überzeugt mit schnellem sowie freundlichem Service.</p>
+
+            <div class="hero-ctas">
+              <a href="#rechner" class="btn btn-primary">Preis berechnen</a>
+              <a href="tel:+4917621031675" class="btn btn-secondary">Anrufen</a>
+              <a href="https://wa.me/4917621031675" target="_blank" rel="noopener" class="btn btn-tint" data-wa-only data-wa-quick>WhatsApp</a>
+            </div>
+
+            <div class="hero-trust">
+              <span class="trust-stars" aria-hidden="true">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+              <span><strong>5,0</strong> bei Google · 21 Bewertungen</span>
+              <span class="meister-badge" data-meister="" hidden>Meisterbetrieb</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-media">
+              <img src="./img/hero.jpg" alt="Fahrzeugaufbereitung und Lackpolitur bei Glanzpate in Koblenz" width="1344" height="756">
+            </figure>
+            <div class="hero-pillars" aria-label="Schwerpunkte">
+              <div class="hero-pillar">Innen &amp; Außen</div>
+              <div class="hero-pillar">Lackpolitur</div>
+              <div class="hero-pillar">Keramikschutz</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEISTUNGEN -->
+    <section class="section section-soft" id="leistungen">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Leistungen &amp; Pflegepakete</span>
+          <h2 class="section-title">Gründliche Aufbereitung für Lack und Innenraum</h2>
+          <p class="section-desc">
+            Von der schonenden Handwäsche über mehrstufige Lackpolitur bis zur Keramikversiegelung — alle Pakete direkt in den Rechner übernehmbar.
+          </p>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- PREISLISTE -->
+    <section class="section" id="preise">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Transparente Preisübersicht</span>
+          <h2 class="section-title">Richtwerte nach Fahrzeugklasse</h2>
+          <p class="section-desc">
+            Die Kosten richten sich nach Fahrzeuggröße und Lackzustand. Wählen Sie Ihre Klasse für eine schnelle Orientierung vorab.
+          </p>
+        </div>
+
+        <div class="price-card">
+          <table class="price-table" aria-label="Beispielhafte Preisliste nach Fahrzeugklasse">
+            <thead id="price-table-head"></thead>
+            <tbody id="price-table-body"></tbody>
+          </table>
+        </div>
+        <p class="price-footnote">Beispielpreise – Sie legen Ihre Preise fest. Verbindliches Festpreisangebot nach kurzer Sichtung am Fahrzeug.</p>
+      </div>
+    </section>
+
+    <!-- PREISRECHNER & TERMINANFRAGE -->
+    <section class="section section-soft" id="rechner">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Preisrechner &amp; Terminanfrage</span>
+          <h2 class="section-title">Wunschpaket berechnen und anfragen</h2>
+          <p class="section-desc">
+            Fahrzeugklasse wählen, Pflegepakete kombinieren und direkt Ihren Wunschtermin vormerken.
+          </p>
+        </div>
+
+        <div class="calc-layout">
+          <div class="panel">
+            <span class="calc-step-label">1. Fahrzeugklasse wählen</span>
+            <div class="class-grid" id="calc-classes" role="radiogroup" aria-label="Fahrzeugklasse"></div>
+
+            <span class="calc-step-label">2. Leistungen kombinieren</span>
+            <div class="calc-services-list" id="calc-services"></div>
+
+            <div class="calc-result-box">
+              <div>
+                <span class="calc-result-label">Geschätzter Preisrahmen</span>
+                <div class="calc-total tabular" id="calc-total">0 €</div>
+                <p class="calc-subline" id="calc-subline">Beispielpreise — Sie legen Ihre Preise fest</p>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="calc-reset">Auswahl zurücksetzen</button>
+            </div>
+          </div>
+
+          <div class="panel" id="termin">
+            <h3 class="panel-title">Termin anfragen</h3>
+            <ul class="calc-summary-list" id="calc-summary-list" aria-label="Gewählte Übersicht"></ul>
+
+            <form id="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="f-date">Wunschdatum</label>
+                    <input type="date" id="f-date" name="date" required>
+                    <span class="field-hint" id="f-date-hint">Frühestens ab morgen (ohne Sonntag)</span>
+                  </div>
+                  <div class="field">
+                    <label for="f-time">Zeitfenster</label>
+                    <select id="f-time" name="time">
+                      <option value="08:00 – 10:00 Uhr">08:00 – 10:00 Uhr</option>
+                      <option value="10:00 – 12:00 Uhr">10:00 – 12:00 Uhr</option>
+                      <option value="12:00 – 14:00 Uhr">12:00 – 14:00 Uhr</option>
+                      <option value="14:00 – 16:00 Uhr">14:00 – 16:00 Uhr</option>
+                      <option value="16:00 – 18:00 Uhr">16:00 – 18:00 Uhr</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="f-name">Ihr Name</label>
+                    <input type="text" id="f-name" name="name" placeholder="Vor- und Nachname" autocomplete="name" required>
+                  </div>
+                  <div class="field">
+                    <label for="f-phone">Telefonnummer</label>
+                    <input type="tel" id="f-phone" name="phone" placeholder="z. B. 0171 1234567" autocomplete="tel" required>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="f-model">Fahrzeug &amp; Wunsch (optional)</label>
+                  <input type="text" id="f-model" name="model" placeholder="z. B. VW Golf, Schwarzmetallic, Leasingrückgabe">
+                </div>
+              </div>
+
+              <p class="form-feedback" id="form-feedback" role="alert" aria-live="polite"></p>
+
+              <div class="form-actions">
+                <button type="button" class="btn btn-primary" id="btn-whatsapp" data-wa-only>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span>Anfrage per WhatsApp senden</span>
+                </button>
+                <a href="tel:+4917621031675" class="btn btn-secondary" id="btn-call-form">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>Direkt anrufen (+49 (0)176 21031675)</span>
+                </a>
+              </div>
+              <p class="form-note" data-no-wa-only hidden>
+                Rufen Sie uns direkt an und nennen Sie Ihre Wunschpakete — wir stimmen den passenden Termin persönlich ab.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VORHER / NACHHER -->
+    <section class="section" id="vorher-nachher">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Vorher / Nachher im Vergleich</span>
+          <h2 class="section-title">Tiefer Glanz statt Waschanlagen-Kratzer</h2>
+          <p class="section-desc">
+            Ziehen Sie den Regler über den Lack: Links feine Wirbelkratzer und Grauschleier, rechts das polierte und versiegelte Ergebnis.
+          </p>
+        </div>
+
+        <div class="ba-layout">
+          <div class="ba-frame" id="ba-frame">
+            <img class="ba-img" src="./img/after.jpg" alt="Polierter und versiegelter Fahrzeuglack nach der Aufbereitung" width="1344" height="756">
+            <div class="ba-before-wrap" id="ba-before-wrap">
+              <img class="ba-img" src="./img/before.jpg" alt="Fahrzeuglack mit feinen Kratzern vor der Politur" width="1344" height="756">
+            </div>
+            <span class="ba-label ba-label-before">Vorher</span>
+            <span class="ba-label ba-label-after">Nachher</span>
+            <div class="ba-divider" id="ba-divider">
+              <div class="ba-handle" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="9 7 4 12 9 17"/><polyline points="15 7 20 12 15 17"/></svg>
+              </div>
+            </div>
+            <input type="range" class="ba-range" id="ba-range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Vergleich verschieben">
+          </div>
+
+          <div class="ba-steps">
+            <div class="ba-step-card">
+              <span class="ba-step-num">1</span>
+              <div>
+                <h3>Innen &amp; Außen gründlich</h3>
+                <p>Schonende Handwäsche, Felgen, Türfalze sowie Tiefenreinigung für Polster, Leder und Cockpit.</p>
+              </div>
+            </div>
+            <div class="ba-step-card">
+              <span class="ba-step-num">2</span>
+              <div>
+                <h3>Mehrstufige Lackpolitur</h3>
+                <p>Entfernung von Waschkratzern, Hologrammen und matten Stellen für klaren Tiefenglanz.</p>
+              </div>
+            </div>
+            <div class="ba-step-card">
+              <span class="ba-step-num">3</span>
+              <div>
+                <h3>Langlebiger Keramikschutz</h3>
+                <p>Wasser- und schmutzabweisende Versiegelung, die den Lack über Jahre schützt und die Wäsche erleichtert.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UEBER UNS -->
+    <section class="section section-soft" id="ueber-uns">
+      <div class="container">
+        <div class="about-grid">
+          <figure class="about-media">
+            <img src="./img/interior.jpg" alt="Gepflegter Fahrzeuginnenraum nach der Innenaufbereitung bei Glanzpate" width="1344" height="756">
+          </figure>
+
+          <div class="about-copy">
+            <div class="section-head" style="margin-bottom: 16px;">
+              <span class="section-kicker">Über uns</span>
+              <h2 class="section-title">Sorgfalt und klare Absprachen bei Glanzpate</h2>
+            </div>
+
+            <p>Wir kümmern uns in Koblenz um Autowäsche und Fahrzeugpflege für ein sichtbar glänzendes Ergebnis. Bei 21 Google-Bewertungen erreichen wir volle 5,0 Sterne ohne jede negative Kritik. Unsere Kunden schätzen besonders den schnellen Ablauf, die Freundlichkeit und den tiefen Glanz.</p>
+
+            <ul class="about-facts" id="about-facts"></ul>
+
+            <span class="meister-badge" data-meister="" hidden>Meisterbetrieb</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE BEWERTUNGEN -->
+    <section class="section" id="bewertungen">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Kundenbewertungen</span>
+          <h2 class="section-title">Was Kunden an Glanzpate schätzen</h2>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="rating-card">
+            <div>
+              <div class="rating-score-row">
+                <span class="rating-big tabular">5,0</span>
+                <div>
+                  <div class="trust-stars" aria-hidden="true">
+                    <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="icon icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <div class="rating-meta">21 Bewertungen bei Google</div>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Glanzpate%20Kesselheimer%20Weg%208%2C%2056070%20Koblenz" target="_blank" rel="noopener" class="btn btn-tint">
+              <span>Alle Bewertungen auf Google</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+
+          <div class="highlights-wall" id="highlights-wall" aria-label="Das loben Kunden"></div>
+        </div>
+
+        <p class="reviews-note">Ihre echten Google-Bewertungen werden nach Freigabe hier live eingebunden.</p>
+      </div>
+    </section>
+
+    <!-- OEFFNUNGSZEITEN & ANFAHRT -->
+    <section class="section section-soft" id="anfahrt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Standort &amp; Öffnungszeiten</span>
+          <h2 class="section-title">Ihr Weg zu uns in Koblenz</h2>
+        </div>
+
+        <div class="anfahrt-grid">
+          <div class="panel">
+            <h3 style="font-size: 18px; margin-bottom: 8px;">Adresse &amp; Kontakt</h3>
+            <p style="margin: 0 0 4px; font-weight: 700; color: var(--brand);">Glanzpate</p>
+            <p style="margin: 0 0 6px; color: var(--text-secondary);">Kesselheimer Weg 8, 56070 Koblenz</p>
+            <p style="margin: 0 0 18px;">
+              <a href="tel:+4917621031675" class="tabular" style="color: var(--accent-text); font-weight: 700;">+49 (0)176 21031675</a>
+            </p>
+
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px;">
+              <h3 style="font-size: 18px;">Öffnungszeiten</h3>
+              <span class="status-pill" id="anfahrt-status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="anfahrt-status-text">Öffnungszeiten</span>
+              </span>
+            </div>
+
+            <table class="hours-table" aria-label="Öffnungszeiten">
+              <tbody id="hours-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="map-card">
+            <div class="map-preview" aria-hidden="true">
+              <svg viewBox="0 0 560 220" role="img" aria-label="Anfahrtsskizze Koblenz">
+                <rect width="560" height="220" fill="#F4F0E8"/>
+                <path d="M 0 170 C 150 150, 310 120, 560 52" fill="none" stroke="#E2DACB" stroke-width="14"/>
+                <path d="M 0 170 C 150 150, 310 120, 560 52" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+                <path d="M 185 220 L 250 108 L 325 0" fill="none" stroke="#E5DEC9" stroke-width="10"/>
+                <path d="M 80 76 L 440 132" fill="none" stroke="#E9E3D5" stroke-width="7"/>
+                <circle cx="250" cy="108" r="24" fill="#B8893B" fill-opacity="0.20"/>
+                <circle cx="250" cy="108" r="9" fill="#2B2D31" stroke="#FFFFFF" stroke-width="3"/>
+                <rect x="272" y="88" width="160" height="38" rx="10" fill="#FFFFFF" stroke="#D4CCB9"/>
+                <text x="286" y="112" fill="#2B2D31" font-size="13" font-weight="700" font-family="Inter, sans-serif">Koblenz</text>
+              </svg>
+            </div>
+            <div class="map-card-body">
+              <div>
+                <strong style="display: block; font-size: 15.5px; color: var(--brand);">Kesselheimer Weg 8, 56070 Koblenz</strong>
+                <span class="dsgvo-note">DSGVO-Hinweis: Erst beim Klick auf „Route planen“ öffnen Sie Google Maps.</span>
+              </div>
+              <div class="map-actions">
+                <a href="https://www.google.com/maps/search/?api=1&query=Glanzpate%20Kesselheimer%20Weg%208%2C%2056070%20Koblenz" target="_blank" rel="noopener" class="btn btn-primary">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>Route planen</span>
+                </a>
+                <a href="tel:+4917621031675" class="btn btn-secondary">Anrufen</a>
+                <a href="https://wa.me/4917621031675" target="_blank" rel="noopener" class="btn btn-tint" data-wa-only data-wa-quick>WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Häufige Fragen</span>
+          <h2 class="section-title">Kurz und klar beantwortet</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-summary">
+              <span>Wie lange dauert eine Fahrzeugaufbereitung?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Eine gezielte Innen- oder Außenpflege erledigen wir meist innerhalb weniger Stunden. Für eine mehrstufige Politur oder Keramikversiegelung planen wir je nach Fahrzeugzustand ein bis zwei Werktage ein, damit die Versiegelung sauber aushärten kann.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Was ist der Unterschied zwischen Politur und Keramikversiegelung?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Die Politur trägt feine Defekte wie Waschkratzer, Hologramme und Grauschleier aus dem Klarlack ab. Die Keramikversiegelung legt anschließend eine widerstandsfähige Schutzschicht auf den perfekten Lack, sodass Schmutz und Wasser leichter abperlen.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Lohnt sich eine Aufbereitung vor Leasingrückgabe oder Verkauf?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Ja. Gebrauchsspuren im Innenraum, matte Stellen oder feine Kratzer führen bei der Rückgabe häufig zu unnötigen Abzügen. Eine komplette Innen- und Außenaufbereitung sorgt für einen gepflegten Gesamteindruck.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Wie verbindlich sind die Preise im Rechner?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Die gezeigten Beträge sind Beispielpreise zur ersten Orientierung nach Fahrzeugklasse. Den verbindlichen Preis nennen wir Ihnen nach kurzer Sichtung von Lack und Innenraum vor Ort.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Wie pflege ich mein Auto nach einer Versiegelung?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Ideal ist eine schonende Handwäsche oder eine moderne textile Waschstraße ohne aggressive Vorreiniger. Bei der Übergabe geben wir Ihnen passende Tipps für langfristigen Glanz.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading">Glanzpate</h3>
+          <p class="footer-text">Autowäsche · Koblenz</p>
+          <p class="footer-text">Kesselheimer Weg 8, 56070 Koblenz</p>
+          <p class="footer-text"><a href="tel:+4917621031675" class="tabular">+49 (0)176 21031675</a></p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Bereiche</h3>
+          <ul class="footer-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#preise">Preisliste</a></li>
+            <li><a href="#rechner">Preisrechner</a></li>
+            <li><a href="#vorher-nachher">Vorher / Nachher</a></li>
+            <li><a href="#ueber-uns">Über uns</a></li>
+            <li><a href="#anfahrt">Anfahrt &amp; Zeiten</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Rechtliches &amp; Kontakt</h3>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-legal-btn" data-legal="impressum">Impressum</button></li>
+            <li><button type="button" class="footer-legal-btn" data-legal="datenschutz">Datenschutz</button></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Glanzpate%20Kesselheimer%20Weg%208%2C%2056070%20Koblenz" target="_blank" rel="noopener">Route planen</a></li>
+            <li data-wa-only><a href="https://wa.me/4917621031675" target="_blank" rel="noopener" data-wa-quick>WhatsApp schreiben</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Glanzpate · Autowäsche · Koblenz</span>
+        <span>Entwurf für Glanzpate — Platzhalter für Ihre Inhalte</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING PREVIEW CHIP -->
+  <aside class="preview-chip" id="preview-chip" role="status" aria-label="Vorschau-Hinweis">
+    <span>Vorschau für <strong>Glanzpate</strong></span>
+    <button type="button" class="preview-chip-close" id="preview-chip-close" aria-label="Vorschau-Hinweis schließen">×</button>
+  </aside>
+
+  <!-- MOBILE STICKY BAR -->
+  <nav class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Schnellaktionen mobil">
+    <a href="tel:+4917621031675" class="sticky-btn">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Anrufen</span>
+    </a>
+    <a href="https://wa.me/4917621031675" target="_blank" rel="noopener" class="sticky-btn" data-wa-only data-wa-quick>
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#rechner" class="sticky-btn is-accent">
+      <span>Preis</span>
+    </a>
+  </nav>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- LEGAL MODAL -->
+  <dialog class="legal-dialog" id="legal-modal" aria-labelledby="legal-modal-title">
+    <div class="dialog-head">
+      <h3 id="legal-modal-title">Impressum</h3>
+      <button type="button" class="dialog-close" id="legal-modal-close" aria-label="Fenster schließen">
+        <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="dialog-body" id="legal-modal-body"></div>
+  </dialog>
+
+  <!-- Hidden contract data bridges -->
+  <div id="cfg-highlights" hidden>Spiegelnder Lackglanz|Schneller, freundlicher Service|Autopflege in Koblenz</div>
+  <div id="cfg-street" hidden>Kesselheimer Weg 8</div>
+  <div id="cfg-city" hidden>56070 Koblenz</div>
+  <div id="cfg-phone" hidden>+49 (0)176 21031675</div>
+  <script id="data-hours" type="application/json">{}</script>
+  <script id="data-services" type="application/json">[{"id": "aussen", "name": "Außenwäsche von Hand", "desc": "Felgen, Schaum, Trocknen", "prices": [29, 35, 45]}, {"id": "innen", "name": "Innenreinigung", "desc": "Saugen, Cockpit, Scheiben innen", "prices": [49, 59, 75]}, {"id": "komplett", "name": "Komplettaufbereitung innen + außen", "desc": "der Klassiker vor Verkauf oder Leasingrückgabe", "prices": [159, 189, 239]}, {"id": "politur", "name": "Lackpolitur + Versiegelung", "desc": "Kratzer und Hologramme raus", "prices": [249, 299, 379]}, {"id": "keramik", "name": "Keramikversiegelung", "desc": "Schutz für Jahre, leichtere Wäsche", "prices": [449, 529, 649]}, {"id": "polster", "name": "Polster-/Lederreinigung", "desc": "nass, mit Extraktor", "prices": [69, 79, 99]}]</script>
+  <script id="data-classes" type="application/json">[{"name": "Kleinwagen", "ex": "Polo, Corsa, i20, Fiesta"}, {"name": "Kompakt / Kombi", "ex": "Golf, Astra, A4, 3er, Octavia"}, {"name": "SUV / Van", "ex": "Tiguan, X5, Sharan, V-Klasse"}]</script>
+
+  <script>
+    function readText(id, fallback) {
+      const el = document.getElementById(id);
+      return el ? el.textContent.trim() : (fallback || "");
+    }
+
+    function readJson(id, fallback) {
+      try {
+        const el = document.getElementById(id);
+        if (!el) return fallback;
+        const parsed = JSON.parse(el.textContent);
+        return parsed !== null && typeof parsed === "object" ? parsed : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    const FIRM = {
+      name: readText("cfg-name", "Fahrzeugpflege"),
+      category: readText("cfg-category", ""),
+      street: readText("cfg-street", ""),
+      city: readText("cfg-city", ""),
+      phone: readText("cfg-phone", ""),
+      waDigits: (document.body.getAttribute("data-wa") || "").replace(/\D/g, ""),
+      highlights: readText("cfg-highlights", "")
+        .split("|")
+        .map((s) => s.trim())
+        .filter(Boolean)
+    };
+
+    const HOURS = readJson("data-hours", {});
+    const RAW_SERVICES = readJson("data-services", []);
+    const RAW_CLASSES = readJson("data-classes", []);
+
+    const SERVICES = Array.isArray(RAW_SERVICES) ? RAW_SERVICES : [];
+    const CLASSES = Array.isArray(RAW_CLASSES) && RAW_CLASSES.length > 0
+      ? RAW_CLASSES
+      : [{ name: "Standard", ex: "PKW" }];
+
+    const STORAGE_KEY = `rechner_${location.pathname}_${FIRM.name}`.replace(/[^a-zA-Z0-9_-]/g, "_");
+
+    const state = {
+      classIndex: 0,
+      services: SERVICES.length > 0 ? [SERVICES[0].id] : [],
+      date: "",
+      time: "08:00 – 10:00 Uhr",
+      name: "",
+      phone: "",
+      model: ""
+    };
+
+    let toastTimer = null;
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatEuro(num) {
+      return Math.round(num).toLocaleString("de-DE") + " €";
+    }
+
+    function roundTo5(val) {
+      return Math.round(val / 5) * 5;
+    }
+
+    function showToast(message) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = message;
+      el.classList.add("is-visible");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove("is-visible");
+      }, 3400);
+    }
+
+    function initMeisterVisibility() {
+      document.querySelectorAll("[data-meister]").forEach((el) => {
+        const val = (el.getAttribute("data-meister") || "").trim();
+        el.hidden = val !== "1";
+      });
+    }
+
+    function initWhatsAppVisibility() {
+      const hasWa = FIRM.waDigits.length > 0;
+      document.querySelectorAll("[data-wa-only]").forEach((el) => {
+        el.hidden = !hasWa;
+      });
+      document.querySelectorAll("[data-no-wa-only]").forEach((el) => {
+        el.hidden = hasWa;
+      });
+
+      const stickyBar = document.getElementById("mobile-sticky-bar");
+      if (stickyBar) stickyBar.classList.toggle("no-wa", !hasWa);
+
+      const callFormBtn = document.getElementById("btn-call-form");
+      if (callFormBtn && !hasWa) {
+        callFormBtn.classList.remove("btn-secondary");
+        callFormBtn.classList.add("btn-primary");
+      }
+
+      if (hasWa) {
+        const quickMsg = encodeURIComponent(`Hallo ${FIRM.name}-Team, ich interessiere mich für eine Fahrzeugaufbereitung.`);
+        document.querySelectorAll("[data-wa-quick]").forEach((el) => {
+          el.setAttribute("href", `https://wa.me/${FIRM.waDigits}?text=${quickMsg}`);
+        });
+      }
+    }
+
+    function renderHighlights() {
+      const aboutFacts = document.getElementById("about-facts");
+      const wall = document.getElementById("highlights-wall");
+      const checkSvg = '<svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+      const items = FIRM.highlights.length > 0 ? FIRM.highlights : ["Gründliche Reinigung & Pflege"];
+
+      if (aboutFacts) {
+        aboutFacts.innerHTML = items.map((item) => `
+          <li>
+            <span class="about-check" aria-hidden="true">${checkSvg}</span>
+            <span>${escapeHtml(item)}</span>
+          </li>
+        `).join("");
+      }
+
+      if (wall) {
+        wall.innerHTML = items.map((item) => `
+          <div class="highlight-card">
+            <span class="highlight-label">Das loben Kunden</span>
+            <span class="highlight-text">${escapeHtml(item)}</span>
+          </div>
+        `).join("");
+      }
+    }
+
+    function toMinutes(hourVal) {
+      const h = Number(hourVal);
+      if (!Number.isFinite(h)) return null;
+      const hrs = Math.floor(h);
+      const mins = Math.round((h - hrs) * 60);
+      return hrs * 60 + mins;
+    }
+
+    function formatMins(totalMins) {
+      const hrs = Math.floor(totalMins / 60);
+      const mins = totalMins % 60;
+      return `${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
+    }
+
+    function getDayWindow(dayNum) {
+      const entry = HOURS[String(dayNum)];
+      if (!Array.isArray(entry) || entry.length < 2) return null;
+      const open = toMinutes(entry[0]);
+      const close = toMinutes(entry[1]);
+      if (open === null || close === null || close <= open) return null;
+      return [open, close];
+    }
+
+    function renderHoursAndStatus() {
+      const dayNames = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+      const dayShort = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+      const order = [1, 2, 3, 4, 5, 6, 0];
+
+      const now = new Date();
+      const today = now.getDay();
+      const nowMins = now.getHours() * 60 + now.getMinutes();
+
+      const tbody = document.getElementById("hours-tbody");
+      if (tbody) {
+        tbody.innerHTML = order.map((d) => {
+          const win = getDayWindow(d);
+          const timeStr = win ? `${formatMins(win[0])} – ${formatMins(win[1])} Uhr` : "Geschlossen";
+          return `<tr class="${d === today ? "is-today" : ""}"><td>${dayNames[d]}</td><td class="tabular">${timeStr}</td></tr>`;
+        }).join("");
+      }
+
+      let isOpen = false;
+      let statusText = "Öffnungszeiten auf Anfrage";
+      const todayWin = getDayWindow(today);
+
+      if (todayWin && nowMins >= todayWin[0] && nowMins < todayWin[1]) {
+        isOpen = true;
+        statusText = `Jetzt geöffnet bis ${formatMins(todayWin[1])} Uhr`;
+      } else if (todayWin && nowMins < todayWin[0]) {
+        statusText = `Öffnet heute um ${formatMins(todayWin[0])} Uhr`;
+      } else {
+        for (let offset = 1; offset <= 7; offset++) {
+          const nextDay = (today + offset) % 7;
+          const nextWin = getDayWindow(nextDay);
+          if (nextWin) {
+            const label = offset === 1 ? "morgen" : dayShort[nextDay];
+            statusText = `Öffnet ${label} um ${formatMins(nextWin[0])} Uhr`;
+            break;
+          }
+        }
+      }
+
+      const heroPill = document.getElementById("hero-status-pill");
+      const heroText = document.getElementById("hero-status-text");
+      const anfPill = document.getElementById("anfahrt-status-pill");
+      const anfText = document.getElementById("anfahrt-status-text");
+
+      if (heroText) heroText.textContent = statusText;
+      if (anfText) anfText.textContent = statusText;
+      if (heroPill) heroPill.classList.toggle("is-open", isOpen);
+      if (anfPill) anfPill.classList.toggle("is-open", isOpen);
+    }
+
+    function getServicePrice(svc, classIdx) {
+      if (Array.isArray(svc.prices) && svc.prices.length > 0) {
+        const idx = Math.max(0, Math.min(classIdx, svc.prices.length - 1));
+        const val = Number(svc.prices[idx]);
+        return Number.isFinite(val) ? val : 0;
+      }
+      const p = Number(svc.price);
+      return Number.isFinite(p) ? p : 0;
+    }
+
+    function getServicePrefix(svc) {
+      return svc.unit === "ab" ? "ab " : "";
+    }
+
+    function getMinDisplayPrice(svc) {
+      if (Array.isArray(svc.prices) && svc.prices.length > 0) {
+        const nums = svc.prices.map(Number).filter(Number.isFinite);
+        const min = nums.length > 0 ? Math.min(...nums) : 0;
+        return `ab ${formatEuro(min)}`;
+      }
+      return `${getServicePrefix(svc)}${formatEuro(Number(svc.price) || 0)}`;
+    }
+
+    function renderServiceCards() {
+      const grid = document.getElementById("services-grid");
+      if (!grid) return;
+      const shineSvg = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>';
+      const arrowSvg = '<svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>';
+
+      grid.innerHTML = SERVICES.map((svc) => `
+        <article class="service-card">
+          <div>
+            <div class="service-meta-row">
+              <span class="service-icon-box" aria-hidden="true">${shineSvg}</span>
+              <span class="service-price-tag tabular">${escapeHtml(getMinDisplayPrice(svc))}</span>
+            </div>
+            <h3 class="service-title">${escapeHtml(svc.name || "")}</h3>
+            <p class="service-desc">${escapeHtml(svc.desc || "")}</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm service-btn js-add-service" data-service-id="${escapeHtml(svc.id)}">
+            <span>In den Rechner</span>
+            ${arrowSvg}
+          </button>
+        </article>
+      `).join("");
+    }
+
+    function renderPriceTable() {
+      const thead = document.getElementById("price-table-head");
+      const tbody = document.getElementById("price-table-body");
+      if (!thead || !tbody) return;
+
+      thead.innerHTML = `
+        <tr>
+          <th>Leistung</th>
+          ${CLASSES.map((c) => `<th>${escapeHtml(c.name || "")}</th>`).join("")}
+        </tr>
+      `;
+
+      tbody.innerHTML = SERVICES.map((svc) => `
+        <tr>
+          <td class="price-name-cell">
+            <span>${escapeHtml(svc.name || "")}</span>
+            ${svc.desc ? `<span class="price-name-sub">${escapeHtml(svc.desc)}</span>` : ""}
+          </td>
+          ${CLASSES.map((c, idx) => `
+            <td class="price-val-cell tabular">
+              <span class="price-class-mobile">${escapeHtml(c.name || "")}</span>
+              <span class="price-num">ab ${formatEuro(getServicePrice(svc, idx))}</span>
+            </td>
+          `).join("")}
+        </tr>
+      `).join("");
+    }
+
+    function calculateEstimate() {
+      const cls = CLASSES[state.classIndex] || CLASSES[0];
+      const selectedServices = SERVICES.filter((s) => state.services.includes(s.id));
+      const subtotal = selectedServices.reduce((sum, s) => sum + getServicePrice(s, state.classIndex), 0);
+      const minPrice = roundTo5(subtotal * 0.9);
+      const maxPrice = roundTo5(subtotal * 1.1);
+      return { cls, selectedServices, subtotal, minPrice, maxPrice };
+    }
+
+    function formatRangeText(calc) {
+      if (calc.selectedServices.length === 0) return "0 €";
+      return calc.minPrice === calc.maxPrice
+        ? `ca. ${formatEuro(calc.minPrice)}`
+        : `ca. ${calc.minPrice.toLocaleString("de-DE")}–${formatEuro(calc.maxPrice)}`;
+    }
+
+    function renderCalculator() {
+      const classContainer = document.getElementById("calc-classes");
+      if (classContainer) {
+        classContainer.innerHTML = CLASSES.map((c, idx) => {
+          const active = idx === state.classIndex;
+          return `
+            <button type="button" class="class-btn${active ? " is-active" : ""}" role="radio" aria-checked="${active}" data-class-idx="${idx}">
+              <span class="class-btn-name">${escapeHtml(c.name || "")}</span>
+              <span class="class-btn-ex">${escapeHtml(c.ex || "")}</span>
+            </button>
+          `;
+        }).join("");
+      }
+
+      const svcContainer = document.getElementById("calc-services");
+      if (svcContainer) {
+        svcContainer.innerHTML = SERVICES.map((s) => {
+          const active = state.services.includes(s.id);
+          const price = getServicePrice(s, state.classIndex);
+          return `
+            <button type="button" class="service-chip${active ? " is-active" : ""}" aria-pressed="${active}" data-service-id="${escapeHtml(s.id)}">
+              <span class="chip-left">
+                <span class="chip-check" aria-hidden="true">
+                  ${active ? '<svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>' : ""}
+                </span>
+                <span class="chip-title">${escapeHtml(s.name || "")}</span>
+              </span>
+              <span class="chip-price tabular">${escapeHtml(getServicePrefix(s))}${formatEuro(price)}</span>
+            </button>
+          `;
+        }).join("");
+      }
+
+      const calc = calculateEstimate();
+      const totalEl = document.getElementById("calc-total");
+      const sublineEl = document.getElementById("calc-subline");
+      const listEl = document.getElementById("calc-summary-list");
+
+      if (totalEl && sublineEl) {
+        if (calc.selectedServices.length === 0) {
+          totalEl.textContent = "0 €";
+          sublineEl.textContent = "Bitte mindestens eine Leistung auswählen · Beispielpreise";
+        } else {
+          totalEl.textContent = formatRangeText(calc);
+          sublineEl.textContent = "Beispielpreise — Sie legen Ihre Preise fest";
+        }
+      }
+
+      if (listEl) {
+        const items = [`<li><span>Fahrzeugklasse</span><strong>${escapeHtml(calc.cls.name || "")}</strong></li>`];
+        if (calc.selectedServices.length === 0) {
+          items.push("<li><span>Leistungen</span><strong>Noch keine Auswahl</strong></li>");
+        } else {
+          calc.selectedServices.forEach((s) => {
+            items.push(`<li><span>${escapeHtml(s.name || "")}</span><strong class="tabular">${escapeHtml(getServicePrefix(s))}${formatEuro(getServicePrice(s, state.classIndex))}</strong></li>`);
+          });
+        }
+        listEl.innerHTML = items.join("");
+      }
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== "object") return;
+        if (Number.isInteger(parsed.classIndex) && parsed.classIndex >= 0 && parsed.classIndex < CLASSES.length) {
+          state.classIndex = parsed.classIndex;
+        }
+        if (Array.isArray(parsed.services)) {
+          state.services = parsed.services.filter((id) => SERVICES.some((s) => s.id === id));
+        }
+        if (typeof parsed.date === "string") state.date = parsed.date;
+        if (typeof parsed.time === "string") state.time = parsed.time;
+        if (typeof parsed.name === "string") state.name = parsed.name;
+        if (typeof parsed.phone === "string") state.phone = parsed.phone;
+        if (typeof parsed.model === "string") state.model = parsed.model;
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function toLocalDateStr(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function validateDateHint(warningMessage) {
+      const dateInput = document.getElementById("f-date");
+      const hint = document.getElementById("f-date-hint");
+      if (!dateInput || !hint) return;
+      if (warningMessage) {
+        hint.textContent = warningMessage;
+        hint.className = "field-hint is-warn";
+        return;
+      }
+      if (!dateInput.value) {
+        hint.textContent = "Frühestens ab morgen (ohne Sonntag)";
+        hint.className = "field-hint";
+        return;
+      }
+      const chosen = new Date(dateInput.value + "T12:00:00");
+      if (chosen.getDay() === 0) {
+        dateInput.value = "";
+        state.date = "";
+        hint.textContent = "Sonntags geschlossen – bitte Mo–Sa wählen.";
+        hint.className = "field-hint is-warn";
+      } else {
+        hint.textContent = "Wunschtermin vorgemerkt";
+        hint.className = "field-hint";
+      }
+    }
+
+    function syncInputsFromState() {
+      const dateInput = document.getElementById("f-date");
+      const timeSelect = document.getElementById("f-time");
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+
+      if (nameInput) nameInput.value = state.name;
+      if (phoneInput) phoneInput.value = state.phone;
+      if (modelInput) modelInput.value = state.model;
+      if (timeSelect && state.time) timeSelect.value = state.time;
+
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setHours(12, 0, 0, 0);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        const minStr = toLocalDateStr(tomorrow);
+        dateInput.min = minStr;
+        const storedValid = Boolean(
+          state.date &&
+          state.date >= minStr &&
+          new Date(state.date + "T12:00:00").getDay() !== 0
+        );
+        if (storedValid) {
+          dateInput.value = state.date;
+        } else {
+          dateInput.value = "";
+          state.date = "";
+        }
+        validateDateHint();
+      }
+    }
+
+    function validateForm() {
+      const dateInput = document.getElementById("f-date");
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const feedback = document.getElementById("form-feedback");
+
+      const dateVal = dateInput ? dateInput.value : "";
+      const nameVal = (nameInput ? nameInput.value : "").trim();
+      const phoneVal = (phoneInput ? phoneInput.value : "").trim();
+
+      const dateBad = !dateVal || new Date(dateVal + "T12:00:00").getDay() === 0;
+      const nameBad = nameVal.length < 2;
+      const phoneBad = phoneVal.replace(/[^0-9+]/g, "").length < 6;
+
+      if (dateInput) dateInput.classList.toggle("is-invalid", dateBad);
+      if (nameInput) nameInput.classList.toggle("is-invalid", nameBad);
+      if (phoneInput) phoneInput.classList.toggle("is-invalid", phoneBad);
+
+      if (dateBad || nameBad || phoneBad) {
+        if (feedback) {
+          feedback.textContent = "Bitte Wunschtermin (Mo–Sa), Ihren Namen und Ihre Telefonnummer angeben.";
+        }
+        if (dateBad && dateInput) dateInput.focus();
+        else if (nameBad && nameInput) nameInput.focus();
+        else if (phoneBad && phoneInput) phoneInput.focus();
+        return false;
+      }
+
+      if (feedback) feedback.textContent = "";
+      return true;
+    }
+
+    function buildInquiryMessage() {
+      const calc = calculateEstimate();
+      const lines = [
+        `Hallo ${FIRM.name}-Team, ich möchte einen Pflegetermin anfragen:`,
+        "",
+        `Fahrzeugklasse: ${calc.cls.name}`
+      ];
+
+      if (state.model.trim()) {
+        lines.push(`Fahrzeug / Wunsch: ${state.model.trim()}`);
+      }
+
+      if (calc.selectedServices.length > 0) {
+        const svcLines = calc.selectedServices.map(
+          (s) => `- ${s.name} (${getServicePrefix(s)}${formatEuro(getServicePrice(s, state.classIndex))})`
+        );
+        lines.push(`Leistungen:\n${svcLines.join("\n")}`);
+        lines.push(`Geschätzter Preisrahmen: ${formatRangeText(calc)}`);
+      } else {
+        lines.push("Leistungen: Beratung / Lackcheck");
+      }
+
+      if (state.date) {
+        const [y, m, d] = state.date.split("-");
+        lines.push(`Wunschtermin: ${d}.${m}.${y} (${state.time || "nach Absprache"})`);
+      }
+
+      lines.push(`Name: ${state.name.trim()}`);
+      lines.push(`Telefon: ${state.phone.trim()}`);
+      return lines.join("\n");
+    }
+
+    function bindEvents() {
+      const classContainer = document.getElementById("calc-classes");
+      const svcContainer = document.getElementById("calc-services");
+      const servicesGrid = document.getElementById("services-grid");
+      const resetBtn = document.getElementById("calc-reset");
+
+      if (classContainer) {
+        classContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-class-idx]");
+          if (!btn) return;
+          state.classIndex = Number(btn.getAttribute("data-class-idx")) || 0;
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (svcContainer) {
+        svcContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-service-id]");
+          if (!btn) return;
+          const id = btn.getAttribute("data-service-id");
+          const idx = state.services.indexOf(id);
+          if (idx >= 0) state.services.splice(idx, 1);
+          else state.services.push(id);
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (servicesGrid) {
+        servicesGrid.addEventListener("click", (e) => {
+          const btn = e.target.closest(".js-add-service");
+          if (!btn) return;
+          const id = btn.getAttribute("data-service-id");
+          if (id && SERVICES.some((s) => s.id === id) && !state.services.includes(id)) {
+            state.services.push(id);
+            saveState();
+            renderCalculator();
+          }
+          const target = document.getElementById("rechner");
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          showToast("Leistung in den Preisrechner übernommen");
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          state.classIndex = 0;
+          state.services = [];
+          saveState();
+          renderCalculator();
+          showToast("Auswahl zurückgesetzt");
+        });
+      }
+
+      const dateInput = document.getElementById("f-date");
+      const timeSelect = document.getElementById("f-time");
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+
+      if (dateInput) {
+        dateInput.addEventListener("change", () => {
+          const val = dateInput.value;
+          const minStr = dateInput.min || "";
+          dateInput.classList.remove("is-invalid");
+          if (!val) {
+            state.date = "";
+            validateDateHint();
+            saveState();
+            return;
+          }
+          if (minStr && val < minStr) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Frühestens ab morgen – bitte Datum ab morgen wählen.");
+            saveState();
+            return;
+          }
+          if (new Date(val + "T12:00:00").getDay() === 0) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Sonntags geschlossen – bitte Mo–Sa wählen.");
+            saveState();
+            return;
+          }
+          state.date = val;
+          validateDateHint();
+          saveState();
+        });
+      }
+
+      if (timeSelect) {
+        timeSelect.addEventListener("change", () => {
+          state.time = timeSelect.value;
+          saveState();
+        });
+      }
+      if (nameInput) {
+        nameInput.addEventListener("input", () => {
+          state.name = nameInput.value;
+          nameInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (phoneInput) {
+        phoneInput.addEventListener("input", () => {
+          state.phone = phoneInput.value;
+          phoneInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (modelInput) {
+        modelInput.addEventListener("input", () => {
+          state.model = modelInput.value;
+          saveState();
+        });
+      }
+
+      const btnWa = document.getElementById("btn-whatsapp");
+      if (btnWa) {
+        btnWa.addEventListener("click", () => {
+          if (!FIRM.waDigits) return;
+          if (!validateForm()) return;
+          const message = buildInquiryMessage();
+          const waUrl = `https://wa.me/${FIRM.waDigits}?text=${encodeURIComponent(message)}`;
+          window.open(waUrl, "_blank", "noopener");
+        });
+      }
+
+      const chipClose = document.getElementById("preview-chip-close");
+      const chip = document.getElementById("preview-chip");
+      if (chipClose && chip) {
+        chipClose.addEventListener("click", () => {
+          chip.hidden = true;
+        });
+      }
+    }
+
+    function initBeforeAfterSlider() {
+      const frame = document.getElementById("ba-frame");
+      const beforeWrap = document.getElementById("ba-before-wrap");
+      const divider = document.getElementById("ba-divider");
+      const range = document.getElementById("ba-range");
+      if (!frame || !beforeWrap || !divider || !range) return;
+
+      function setPosition(pct) {
+        const clamped = Math.max(0, Math.min(100, Number(pct)));
+        beforeWrap.style.clipPath = `inset(0 ${100 - clamped}% 0 0)`;
+        divider.style.left = `${clamped}%`;
+        range.value = String(Math.round(clamped));
+      }
+
+      function updateFromClientX(clientX) {
+        const rect = frame.getBoundingClientRect();
+        if (!rect.width) return;
+        setPosition(((clientX - rect.left) / rect.width) * 100);
+      }
+
+      let dragging = false;
+      range.addEventListener("input", (e) => setPosition(e.target.value));
+      range.addEventListener("pointerdown", (e) => {
+        dragging = true;
+        updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointermove", (e) => {
+        if (dragging) updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointerup", () => { dragging = false; });
+      window.addEventListener("pointercancel", () => { dragging = false; });
+
+      setPosition(50);
+    }
+
+    function initStickyObserver() {
+      const hero = document.getElementById("hero");
+      const mobileBar = document.getElementById("mobile-sticky-bar");
+      if (!hero || !mobileBar) return;
+
+      const toggleBars = (visible) => {
+        mobileBar.classList.toggle("is-visible", visible);
+        document.body.classList.toggle("sticky-open", visible);
+      };
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => toggleBars(!entry.isIntersecting));
+        }, { threshold: 0.12 });
+        observer.observe(hero);
+      } else {
+        window.addEventListener("scroll", () => {
+          toggleBars(window.scrollY > 380);
+        }, { passive: true });
+      }
+    }
+
+    function initLegalModal() {
+      const modal = document.getElementById("legal-modal");
+      const titleEl = document.getElementById("legal-modal-title");
+      const bodyEl = document.getElementById("legal-modal-body");
+      const closeBtn = document.getElementById("legal-modal-close");
+      if (!modal || !titleEl || !bodyEl) return;
+
+      const legalTexts = {
+        impressum: {
+          title: "Impressum",
+          html: `<p><strong>Platzhalter — Angaben des Inhabers</strong></p>
+            <p>${escapeHtml(FIRM.name)}<br>${escapeHtml(FIRM.street)}<br>${escapeHtml(FIRM.city)}<br>Telefon: ${escapeHtml(FIRM.phone)}</p>
+            <p>Hinweis: Dies ist ein unverbindlicher Website-Entwurf. Vor Veröffentlichung werden hier die vollständigen gesetzlichen Pflichtangaben des Inhabers eingesetzt.</p>`
+        },
+        datenschutz: {
+          title: "Datenschutz",
+          html: `<p><strong>Platzhalter — Angaben des Inhabers</strong></p>
+            <p>Dieser Entwurf lädt keine externen Schriftarten, keine Tracking-Skripte und keine eingebetteten Karten. Ihre Eingaben im Preisrechner werden ausschließlich lokal in Ihrem Browser zwischengespeichert.</p>
+            <p>Erst wenn Sie aktiv auf „WhatsApp“ oder „Route planen“ klicken, verlassen Sie diese Seite.</p>`
+        }
+      };
+
+      document.querySelectorAll("[data-legal]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = legalTexts[btn.getAttribute("data-legal")] || legalTexts.impressum;
+          titleEl.textContent = item.title;
+          bodyEl.innerHTML = item.html;
+          if (typeof modal.showModal === "function") modal.showModal();
+          else modal.setAttribute("open", "");
+        });
+      });
+
+      const closeModal = () => {
+        if (typeof modal.close === "function") modal.close();
+        else modal.removeAttribute("open");
+      };
+
+      if (closeBtn) closeBtn.addEventListener("click", closeModal);
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+    }
+
+    function syncHeaderOffset() {
+      const header = document.querySelector(".site-header");
+      if (header) {
+        document.documentElement.style.setProperty("--header-offset", `${header.offsetHeight + 12}px`);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      syncHeaderOffset();
+      window.addEventListener("resize", syncHeaderOffset);
+      initMeisterVisibility();
+      initWhatsAppVisibility();
+      renderHighlights();
+      renderHoursAndStatus();
+      renderServiceCards();
+      renderPriceTable();
+      loadState();
+      syncInputsFromState();
+      renderCalculator();
+      bindEvents();
+      initBeforeAfterSlider();
+      initStickyObserver();
+      initLegalModal();
+      setInterval(renderHoursAndStatus, 60000);
+    });
+  </script>
+<style id="sf-post">.preview-chip{position:static!important;display:inline-flex!important;margin:0 0 12px!important;box-shadow:none!important;max-width:100%!important;font-size:12.5px!important;z-index:auto!important}.preview-chip-close{display:none!important}.sf-hide{display:none!important}</style>
+<script id="sf-post-js">(function(){function run(){
+var c=document.querySelector('.preview-chip'),h=document.querySelector('.hero h1');
+if(c&&h){var box=h.closest('.hero-copy')||h.parentNode;box.insertBefore(c,box.firstChild);}
+if(true){
+ var st=document.getElementById('hero-status-text');if(st){var p=st.closest('[id*=status-pill],[class*=status],[class*=pill]')||st.parentNode;p.classList.add('sf-hide');}
+ document.querySelectorAll('span,small,div,p').forEach(function(e){if(e.children.length<3&&/^(Jetzt geöffnet|Geschlossen ·|Öffnet (heute|morgen))/.test((e.textContent||'').trim()))e.classList.add('sf-hide');});
+ document.querySelectorAll('tbody').forEach(function(tb){if(/Montag|Dienstag/.test(tb.textContent)){tb.innerHTML='<tr><td colspan="2">Öffnungszeiten auf Anfrage – rufen Sie uns kurz an.</td></tr>';}});
+}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,0)});else setTimeout(run,0);})();</script>
+</body>
+</html>

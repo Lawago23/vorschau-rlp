@@ -1,0 +1,2991 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#13294B">
+  <title>KFZ-Meisterbetrieb Thomas Dahm · Kfz-Werkstatt · Mülheim-Kärlich</title>
+  <meta name="description" content="KFZ-Meisterbetrieb Thomas Dahm — Kfz-Werkstatt · Mülheim-Kärlich in Mülheim-Kärlich. Der Meisterbetrieb in Mülheim-Kärlich ist auf Unfallinstandsetzung und Korrosionsschutz spezialisiert und bietet ehrliche Diagnose samt Ersatzwagen.">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("./fonts/inter.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --brand: #13294B;
+      --brand-hover: #0E203B;
+      --brand-ink: #FFFFFF;
+      --accent: #C62828;
+      --accent-hover: #A61F1F;
+      --tint: #EEF2F8;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --star: #F59E0B;
+      --open: #16A34A;
+      --open-tint: #DCFCE7;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.10);
+      --radius-btn: 10px;
+      --radius-card: 12px;
+      --radius-lg: 16px;
+      --container-max: 1200px;
+      --header-offset: 72px;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--header-offset);
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    section[id] {
+      scroll-margin-top: var(--header-offset);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: clip;
+      padding-bottom: calc(74px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    body[data-wa=""] [data-wa-only] {
+      display: none !important;
+    }
+
+    body:not([data-meister="1"]) [data-meister-only] {
+      display: none !important;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--brand);
+      letter-spacing: -0.02em;
+      overflow-wrap: break-word;
+    }
+
+    h1 {
+      font-size: clamp(1.875rem, 1.35rem + 2.2vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    h2 {
+      font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.16;
+    }
+
+    h3 {
+      font-size: 1.125rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 24px;
+      }
+    }
+
+    .section {
+      padding-block: 44px;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding-block: 68px;
+      }
+    }
+
+    .section-soft {
+      background-color: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .section-lead {
+      margin-top: 10px;
+      color: var(--text-muted);
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    /* Icons */
+    .icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon-sm {
+      width: 15px;
+      height: 15px;
+    }
+
+    .icon-lg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .icon-star {
+      fill: var(--star);
+      stroke: var(--star);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 11px 18px;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 15px;
+      line-height: 1.25;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: #FFFFFF;
+      border-color: var(--border-strong);
+      color: var(--brand);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--tint);
+      border-color: var(--brand);
+    }
+
+    .btn-brand {
+      background-color: var(--brand);
+      border-color: var(--brand);
+      color: var(--brand-ink);
+    }
+
+    .btn-brand:hover {
+      background-color: var(--brand-hover);
+      border-color: var(--brand-hover);
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 60px;
+      padding-block: 8px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .brand-mark {
+      display: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background-color: var(--brand);
+      color: #FFFFFF;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 420px) {
+      .brand-mark {
+        display: grid;
+      }
+    }
+
+    .brand-name {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--brand);
+      word-break: normal;
+      overflow-wrap: break-word;
+    }
+
+    @media (min-width: 768px) {
+      .brand-name {
+        font-size: 17px;
+      }
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .header-nav a {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--brand);
+      background-color: var(--tint);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .header-call-mobile {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 9999px;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-call-mobile:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .header-phone-desktop,
+    .header-termin-desktop {
+      display: none;
+    }
+
+    @media (min-width: 960px) {
+      .header-nav {
+        display: flex;
+      }
+
+      .header-call-mobile {
+        display: none;
+      }
+
+      .header-phone-desktop {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--brand);
+      }
+
+      .header-phone-desktop:hover {
+        background-color: var(--tint);
+      }
+
+      .header-termin-desktop {
+        display: inline-flex;
+        min-height: 40px;
+        padding: 8px 16px;
+        font-size: 14px;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+      border-bottom: 1px solid var(--border);
+      padding-block: 20px 32px;
+    }
+
+    @media (min-width: 960px) {
+      .hero {
+        padding-block: 48px 56px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.06fr 0.94fr;
+        gap: 44px;
+      }
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background-color: var(--tint);
+      color: var(--brand);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background-color: #94A3B8;
+      flex-shrink: 0;
+    }
+
+    .status-dot.is-open {
+      background-color: var(--open);
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+    }
+
+    .hero-desc {
+      margin-top: 12px;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      max-width: 560px;
+    }
+
+    @media (min-width: 960px) {
+      .hero-desc {
+        margin-top: 16px;
+        font-size: 17px;
+      }
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .hero-actions .btn {
+      flex: 1 1 auto;
+    }
+
+    @media (min-width: 520px) {
+      .hero-actions .btn {
+        flex: 0 0 auto;
+      }
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .rating-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+    }
+
+    .rating-inline .reviews-count {
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .meister-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background-color: var(--tint);
+      border: 1px solid #D6E0F0;
+      color: var(--brand);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .hero-photo-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 10;
+    }
+
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+    }
+
+    .service-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .service-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--tint);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .service-price-pill {
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background-color: var(--tint);
+      color: var(--brand);
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .service-desc {
+      margin-top: 6px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .service-add-btn {
+      width: 100%;
+      min-height: 40px;
+      font-size: 14px;
+      padding: 8px 14px;
+    }
+
+    /* Preisliste */
+    .price-table-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .price-desktop-table {
+      display: none;
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .price-desktop-table th,
+    .price-desktop-table td {
+      padding: 14px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .price-desktop-table thead th {
+      background-color: var(--tint);
+      color: var(--brand);
+      font-size: 14px;
+      font-weight: 700;
+      vertical-align: top;
+    }
+
+    .price-th-sub {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .price-desktop-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .price-desktop-table tbody tr:hover {
+      background-color: #FAFBFD;
+    }
+
+    .price-cell {
+      font-weight: 700;
+      color: var(--brand);
+      white-space: nowrap;
+    }
+
+    .price-mobile-list {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .price-mobile-item {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .price-mobile-item:last-child {
+      border-bottom: none;
+    }
+
+    .price-mobile-title {
+      font-weight: 700;
+      color: var(--brand);
+      font-size: 15px;
+    }
+
+    .price-mobile-desc {
+      margin-top: 2px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .price-mobile-cols {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .price-mobile-box {
+      padding: 8px;
+      border-radius: 8px;
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+    }
+
+    .price-mobile-cls {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.25;
+    }
+
+    .price-mobile-val {
+      display: block;
+      margin-top: 2px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brand);
+    }
+
+    @media (min-width: 768px) {
+      .price-desktop-table {
+        display: table;
+      }
+
+      .price-mobile-list {
+        display: none;
+      }
+    }
+
+    .price-footnote {
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Calculator & Booking */
+    .calc-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .calc-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 28px;
+      }
+    }
+
+    .panel {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 768px) {
+      .panel {
+        padding: 26px;
+      }
+    }
+
+    .step-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brand);
+    }
+
+    .btn-link-reset {
+      background: none;
+      border: none;
+      padding: 4px 8px;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    .btn-link-reset:hover {
+      color: var(--brand);
+      background-color: var(--tint);
+    }
+
+    .class-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    @media (min-width: 560px) {
+      .class-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .class-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      padding: 12px 14px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border-strong);
+      background-color: #FFFFFF;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .class-btn:hover {
+      border-color: var(--brand);
+    }
+
+    .class-btn.is-active {
+      background-color: var(--tint);
+      border-color: var(--brand);
+      box-shadow: inset 0 0 0 1px var(--brand);
+    }
+
+    .class-btn-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brand);
+    }
+
+    .class-btn-ex {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+
+    .svc-chip-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .service-chip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--border-strong);
+      background-color: var(--bg-soft);
+    }
+
+    .service-chip.is-active {
+      background-color: var(--tint);
+      border-color: var(--brand);
+    }
+
+    .chip-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .chip-check {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 1.5px solid var(--border-strong);
+      background-color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: #FFFFFF;
+    }
+
+    .service-chip.is-active .chip-check {
+      background-color: var(--brand);
+      border-color: var(--brand);
+    }
+
+    .chip-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .chip-price {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brand);
+      flex-shrink: 0;
+    }
+
+    /* Summary & Form */
+    .estimate-box {
+      padding: 16px 18px;
+      border-radius: var(--radius-card);
+      background-color: var(--tint);
+      border: 1px solid #D6E0F0;
+      margin-bottom: 18px;
+    }
+
+    .estimate-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand);
+    }
+
+    .estimate-total {
+      margin-top: 2px;
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--brand);
+      letter-spacing: -0.02em;
+    }
+
+    .estimate-sub {
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .summary-list {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 10px 0 0;
+      border-top: 1px solid #D6E0F0;
+      display: grid;
+      gap: 6px;
+      font-size: 13.5px;
+    }
+
+    .summary-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      color: var(--text-muted);
+    }
+
+    .summary-list strong {
+      color: var(--text);
+      font-weight: 600;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 520px) {
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--brand);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background-color: #FFFFFF;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(19, 41, 75, 0.12);
+    }
+
+    .field input.is-invalid {
+      border-color: var(--accent);
+      background-color: #FEF2F2;
+    }
+
+    .field-hint {
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .field-hint.is-warn {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .form-feedback {
+      min-height: 18px;
+      margin-top: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .form-actions {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    /* Vorher/Nachher Slider */
+    .ba-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .ba-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 36px;
+      }
+    }
+
+    .ba-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      background-color: var(--bg-soft);
+      user-select: none;
+    }
+
+    .ba-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .ba-before-wrap {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 50% 0 0);
+    }
+
+    .ba-tag {
+      position: absolute;
+      bottom: 12px;
+      padding: 5px 11px;
+      border-radius: 9999px;
+      background-color: rgba(255, 255, 255, 0.94);
+      color: var(--brand);
+      font-size: 12.5px;
+      font-weight: 700;
+      box-shadow: var(--shadow-sm);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ba-tag-before {
+      left: 12px;
+    }
+
+    .ba-tag-after {
+      right: 12px;
+    }
+
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background-color: #FFFFFF;
+      box-shadow: 0 0 6px rgba(15, 23, 42, 0.45);
+      transform: translateX(-50%);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .ba-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 9999px;
+      background-color: var(--brand);
+      color: #FFFFFF;
+      border: 2px solid #FFFFFF;
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .ba-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 4;
+    }
+
+    .ba-points {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .ba-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    .ba-points svg {
+      color: var(--open);
+      margin-top: 3px;
+    }
+
+    /* Über uns */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .about-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 40px;
+      }
+    }
+
+    .about-photo {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 10;
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-text {
+      margin-top: 12px;
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    .about-facts {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .about-fact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .about-fact-item svg {
+      color: var(--open);
+    }
+
+    /* Google Reviews */
+    .reviews-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 900px) {
+      .reviews-layout {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 24px;
+      }
+    }
+
+    .rating-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 24px;
+      background-color: var(--tint);
+      border: 1px solid #D6E0F0;
+      border-radius: var(--radius-lg);
+    }
+
+    .rating-score-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .rating-big {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--brand);
+    }
+
+    .rating-stars {
+      display: inline-flex;
+      gap: 3px;
+    }
+
+    .rating-meta {
+      margin-top: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .rating-note {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .highlights-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 22px;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .highlight-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .highlight-card svg {
+      color: var(--brand);
+    }
+
+    /* Hours & Directions */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 820px) {
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+    }
+
+    .info-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      margin-top: 12px;
+    }
+
+    .hours-table td {
+      padding: 8px 6px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .hours-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .hours-table tr.is-today td {
+      background-color: var(--tint);
+      color: var(--brand);
+      font-weight: 700;
+    }
+
+    .address-block {
+      margin-top: 12px;
+      padding: 16px;
+      border-radius: 10px;
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 15.5px;
+      line-height: 1.6;
+    }
+
+    .address-block strong {
+      color: var(--brand);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 10px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 18px;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--brand);
+      cursor: pointer;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary svg {
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] summary svg {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 18px 16px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--brand);
+      color: #FFFFFF;
+      padding-block: 36px 28px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-brand {
+      font-size: 17px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .footer-meta {
+      margin-top: 6px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: 1.55;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      align-items: center;
+    }
+
+    .footer-link-btn {
+      background: none;
+      border: none;
+      padding: 6px 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .footer-link-btn:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 42;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      background-color: rgba(255, 255, 255, 0.98);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 18px rgba(15, 23, 42, 0.08);
+    }
+
+    .mobile-sticky-bar.no-wa {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    .sticky-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 8px 10px;
+      border-radius: var(--radius-btn);
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      background-color: #FFFFFF;
+      color: var(--brand);
+    }
+
+    .sticky-action-accent {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    /* Floating Preview Chip */
+    .preview-chip {
+      position: fixed;
+      right: 14px;
+      bottom: calc(74px + env(safe-area-inset-bottom));
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      max-width: calc(100vw - 28px);
+      padding: 7px 10px 7px 12px;
+      border-radius: 10px;
+      background-color: rgba(255, 255, 255, 0.97);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-md);
+      font-size: 12px;
+      line-height: 1.3;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 768px) {
+      .preview-chip {
+        bottom: 18px;
+        right: 18px;
+      }
+    }
+
+    .preview-chip strong {
+      color: var(--brand);
+      font-weight: 600;
+    }
+
+    .preview-chip-close {
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: none;
+      background-color: var(--bg-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .preview-chip-close:hover {
+      background-color: var(--tint);
+      color: var(--brand);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(16px);
+      background-color: var(--brand);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Legal Modal */
+    dialog.legal-modal {
+      width: min(560px, calc(100vw - 24px));
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 20px 44px rgba(15, 23, 42, 0.22);
+      background-color: #FFFFFF;
+      color: var(--text);
+    }
+
+    dialog.legal-modal::backdrop {
+      background-color: rgba(15, 23, 42, 0.45);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      color: var(--brand);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-body {
+      padding: 20px 22px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .modal-body p + p {
+      margin-top: 12px;
+    }
+
+    .modal-body strong {
+      color: var(--brand);
+    }
+  </style>
+</head>
+<body data-wa="" data-meister="1">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </span>
+        <span class="brand-name" id="cfg-name">KFZ-Meisterbetrieb Thomas Dahm</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#preise">Preise</a>
+        <a href="#ueber-uns">Über uns</a>
+        <a href="#anfahrt">Anfahrt</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="header-phone-desktop tabular" href="tel:+4926127445">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+49 (0)261 27445</span>
+        </a>
+        <a class="btn btn-primary header-termin-desktop" href="#rechner">Termin anfragen</a>
+        <a class="header-call-mobile" href="tel:+4926127445" aria-label="Jetzt anrufen: +49 (0)261 27445">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-meta-row">
+            <span class="hero-kicker" id="cfg-category">Kfz-Werkstatt · Mülheim-Kärlich</span>
+            <span class="status-pill">
+              <span class="status-dot" id="hero-status-dot" aria-hidden="true"></span>
+              <span id="hero-status-text">Öffnungszeiten</span>
+            </span>
+          </div>
+
+          <h1>Ihre Werkstatt in Mülheim-Kärlich – ehrlich, schnell, fair</h1>
+          <p class="hero-desc">Der Meisterbetrieb in Mülheim-Kärlich ist auf Unfallinstandsetzung und Korrosionsschutz spezialisiert und bietet ehrliche Diagnose samt Ersatzwagen.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#rechner">
+              <span>Preis berechnen</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a class="btn btn-secondary tabular" href="tel:+4926127445">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Anrufen</span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span class="rating-inline tabular">
+              <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+              <span>4,8 bei Google</span>
+              <span class="reviews-count">· 39 Bewertungen</span>
+            </span>
+            <span class="meister-badge" data-meister-only>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+              <span>Meisterbetrieb</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img src="./img/hero.jpg" alt="Fahrzeug auf der Hebebühne bei KFZ-Meisterbetrieb Thomas Dahm in Mülheim-Kärlich" width="1344" height="756">
+        </div>
+      </div>
+    </section>
+
+    <!-- Leistungen -->
+    <section class="section section-soft" id="leistungen">
+      <div class="container">
+        <div class="section-head">
+          <h2>Unsere Leistungen</h2>
+          <p class="section-lead">Von der regelmäßigen Inspektion bis zur schnellen Reparatur – für alle gängigen Fahrzeugmarken mit klarer Preisorientierung vorab.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- Preisliste -->
+    <section class="section" id="preise">
+      <div class="container">
+        <div class="section-head">
+          <h2>Preisübersicht nach Fahrzeugklasse</h2>
+          <p class="section-lead">Orientierung vor dem Werkstattbesuch – übersichtlich gestaffelt nach Fahrzeuggröße.</p>
+        </div>
+
+        <div class="price-table-card">
+          <table class="price-desktop-table">
+            <thead id="price-thead"></thead>
+            <tbody id="price-tbody"></tbody>
+          </table>
+          <div class="price-mobile-list" id="price-mobile-list"></div>
+        </div>
+        <p class="price-footnote">Beispielpreise – Sie legen Ihre Preise fest. Alle Angaben dienen der ersten Orientierung.</p>
+      </div>
+    </section>
+
+    <!-- Preisrechner + Terminanfrage -->
+    <section class="section section-soft" id="rechner">
+      <div class="container">
+        <div class="section-head">
+          <h2>Preisrechner &amp; Terminanfrage</h2>
+          <p class="section-lead">Wählen Sie Fahrzeugklasse und gewünschte Arbeiten aus – Sie sehen sofort den geschätzten Preisrahmen.</p>
+        </div>
+
+        <div class="calc-layout">
+          <div class="panel">
+            <div class="step-label">
+              <span>1. Fahrzeugklasse wählen</span>
+              <button type="button" class="btn-link-reset" id="calc-reset">Auswahl zurücksetzen</button>
+            </div>
+            <div class="class-grid" id="calc-classes" role="radiogroup" aria-label="Fahrzeugklasse"></div>
+
+            <div class="step-label">
+              <span>2. Leistungen auswählen</span>
+            </div>
+            <div class="svc-chip-list" id="calc-services"></div>
+          </div>
+
+          <div class="panel">
+            <div class="estimate-box">
+              <div class="estimate-label">Geschätzter Preisrahmen</div>
+              <div class="estimate-total tabular" id="calc-total">0 €</div>
+              <div class="estimate-sub" id="calc-subline">Beispielpreise – Sie legen Ihre Preise fest</div>
+              <ul class="summary-list" id="calc-summary-list"></ul>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="f-date">Wunschdatum</label>
+                  <input type="date" id="f-date">
+                  <div class="field-hint" id="f-date-hint">Frühestens ab morgen (ohne Sonntag)</div>
+                </div>
+                <div class="field">
+                  <label for="f-time">Zeitfenster</label>
+                  <select id="f-time">
+                    <option value="08:00 – 10:00 Uhr">08:00 – 10:00 Uhr</option>
+                    <option value="10:00 – 12:00 Uhr">10:00 – 12:00 Uhr</option>
+                    <option value="13:00 – 15:00 Uhr">13:00 – 15:00 Uhr</option>
+                    <option value="15:00 – 17:00 Uhr">15:00 – 17:00 Uhr</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-model">Fahrzeug / Modell (optional)</label>
+                <input type="text" id="f-model" placeholder="z. B. VW Golf 7, Baujahr 2018">
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="f-name">Ihr Name</label>
+                  <input type="text" id="f-name" placeholder="Vor- und Nachname" autocomplete="name">
+                </div>
+                <div class="field">
+                  <label for="f-phone">Ihre Telefonnummer</label>
+                  <input type="tel" id="f-phone" placeholder="z. B. 0171 1234567" autocomplete="tel">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-feedback" id="form-feedback" role="alert"></div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="btn-whatsapp" data-wa-only>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>Termin per WhatsApp anfragen</span>
+              </button>
+
+              <a class="btn btn-secondary tabular" id="btn-call-form" href="tel:+4926127445">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Jetzt anrufen · +49 (0)261 27445</span>
+              </a>
+
+              <button type="button" class="btn btn-secondary" id="btn-copy-summary" data-no-wa-only>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>Anfrage-Text kopieren</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vorher / Nachher -->
+    <section class="section" id="vorher-nachher">
+      <div class="container ba-grid">
+        <div class="ba-frame" id="ba-frame">
+          <img src="./img/after.jpg" alt="Neue Bremsscheibe nach dem Service" width="1344" height="756">
+          <div class="ba-before-wrap" id="ba-before-wrap">
+            <img src="./img/before.jpg" alt="Abgenutzte Bremsscheibe vor dem Wechsel" width="1344" height="756">
+          </div>
+          <span class="ba-tag ba-tag-before">Vorher</span>
+          <span class="ba-tag ba-tag-after">Nachher</span>
+          <div class="ba-divider" id="ba-divider" aria-hidden="true">
+            <span class="ba-knob">
+              <svg class="icon icon-sm" viewBox="0 0 24 24">
+                <polyline points="8 7 3 12 8 17"/>
+                <polyline points="16 7 21 12 16 17"/>
+              </svg>
+            </span>
+          </div>
+          <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Vergleich verschieben">
+        </div>
+
+        <div>
+          <h2>Saubere Arbeit statt schneller Notlösung</h2>
+          <p class="section-lead">Ob Bremsen, Fahrwerk oder Wartung: Wir zeigen Ihnen verständlich, was wirklich gemacht werden muss – und was noch Zeit hat.</p>
+          <ul class="ba-points">
+            <li>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Geprüfte Ersatzteile in Erstausrüsterqualität</span>
+            </li>
+            <li>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Klare Rücksprache, bevor Zusatzarbeiten starten</span>
+            </li>
+            <li>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Auf Wunsch Altteile-Ansicht bei der Fahrzeugabholung</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Über uns -->
+    <section class="section section-soft" id="ueber-uns">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="./img/interior.jpg" alt="Diagnose und Service bei KFZ-Meisterbetrieb Thomas Dahm" width="1344" height="756">
+        </div>
+
+        <div>
+          <span class="meister-badge" data-meister-only style="margin-bottom: 12px;">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <polyline points="9 12 11 14 15 10"/>
+            </svg>
+            <span>Meisterbetrieb in Mülheim-Kärlich</span>
+          </span>
+          <h2>Über KFZ-Meisterbetrieb Thomas Dahm</h2>
+          <p class="about-text">Wir sind Ihr KFZ-Meisterbetrieb in Mülheim-Kärlich mit starkem Fokus auf Karosserie- und Unfallinstandsetzung. Außerdem bieten wir Rostschutz, ehrliche Fahrzeugdiagnose und einen Ersatzwagen während der Reparatur. Unsere Kunden bewerten uns mit 4,8 von 5 Sternen.</p>
+          <div class="about-facts" id="about-facts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google-Bewertungen -->
+    <section class="section" id="bewertungen">
+      <div class="container">
+        <div class="section-head">
+          <h2>Google-Bewertungen</h2>
+          <p class="section-lead">Was Kundinnen und Kunden aus Mülheim-Kärlich und Umgebung an unserer Arbeit schätzen.</p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="rating-card">
+            <div>
+              <div class="rating-score-row">
+                <span class="rating-big tabular">4,8</span>
+                <div class="rating-stars" aria-label="4,8 von 5 Sternen">
+                  <svg class="icon icon-star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="icon icon-star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="icon icon-star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="icon icon-star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="icon icon-star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <div class="rating-meta tabular">39 Bewertungen bei Google</div>
+              <p class="rating-note">Ihre echten Google-Bewertungen werden nach Freigabe hier live eingebunden.</p>
+            </div>
+
+            <div>
+              <a class="btn btn-brand" href="https://www.google.com/maps/search/?api=1&query=KFZ-Meisterbetrieb%20Thomas%20Dahm%20Florinstr.%202%2C%2056218%20M%C3%BClheim-K%C3%A4rlich" target="_blank" rel="noopener">
+                <span>Alle Bewertungen auf Google</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="highlights-panel">
+            <h3>Das loben Kunden</h3>
+            <div class="highlights-grid" id="highlights-wall"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Öffnungszeiten & Anfahrt -->
+    <section class="section section-soft" id="anfahrt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Öffnungszeiten &amp; Anfahrt</h2>
+          <p class="section-lead">Direkt vor Ort in Mülheim-Kärlich – rufen Sie kurz durch oder starten Sie direkt die Route.</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <div>
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+                <h3>Öffnungszeiten</h3>
+                <span class="status-pill">
+                  <span class="status-dot" id="card-status-dot" aria-hidden="true"></span>
+                  <span id="card-status-text">Öffnungszeiten</span>
+                </span>
+              </div>
+              <table class="hours-table">
+                <tbody id="hours-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div>
+              <h3>Standort &amp; Kontakt</h3>
+              <div class="address-block">
+                <strong>KFZ-Meisterbetrieb Thomas Dahm</strong>
+                <span>Florinstr. 2</span><br>
+                <span>56218 Mülheim-Kärlich</span><br>
+                <span class="tabular">Telefon: +49 (0)261 27445</span>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=KFZ-Meisterbetrieb%20Thomas%20Dahm%20Florinstr.%202%2C%2056218%20M%C3%BClheim-K%C3%A4rlich" target="_blank" rel="noopener">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Route planen</span>
+              </a>
+              <a class="btn btn-secondary tabular" href="tel:+4926127445">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Anrufen</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Häufige Fragen</h2>
+          <p class="section-lead">Kurze Antworten auf das, was uns Fahrerinnen und Fahrer am häufigsten vor dem Termin fragen.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span>Bleibt meine Herstellergarantie bei der Inspektion erhalten?</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Ja. Bei Inspektionen nach Herstellervorgabe und der Verwendung von Original- oder gleichwertigen Marken-Ersatzteilen bleibt die gesetzliche Gewährleistung bzw. Herstellergarantie nach EU-Recht vollständig erhalten.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Erfahre ich den genauen Preis vor Beginn der Reparatur?</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Ja. Die Werte im Rechner sind Richtwerte zur ersten Orientierung. Nach kurzer Sichtprüfung oder Diagnose nennen wir Ihnen den konkreten Preis – erst nach Ihrer Freigabe legen wir los.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Für welche Automarken sind Sie ausgestattet?</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Wir betreuen als freie Werkstatt alle gängigen PKW-Marken, Kleintransporter sowie je nach Anliegen auch neuere Modelle mit moderner Fahrzeugelektronik.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Wie schnell bekomme ich einen Termin für HU/AU oder Reifenwechsel?</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">Kleinere Services wie Öl- oder Reifenwechsel planen wir in der Regel innerhalb weniger Werktage ein. Bei akuten Problemen rufen Sie uns am besten direkt an.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">KFZ-Meisterbetrieb Thomas Dahm</div>
+          <div class="footer-meta">
+            Florinstr. 2 · 56218 Mülheim-Kärlich<br>
+            Telefon: <a href="tel:+4926127445">+49 (0)261 27445</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a class="footer-link-btn" href="#leistungen">Leistungen</a>
+          <a class="footer-link-btn" href="#preise">Preise</a>
+          <a class="footer-link-btn" href="#anfahrt">Anfahrt</a>
+          <button type="button" class="footer-link-btn" data-legal="impressum">Impressum</button>
+          <button type="button" class="footer-link-btn" data-legal="datenschutz">Datenschutz</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 KFZ-Meisterbetrieb Thomas Dahm · Entwurf zur Ansicht für den Inhaber
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <nav class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Schnellzugriff">
+    <a class="sticky-action" href="tel:+4926127445">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Anrufen</span>
+    </a>
+    <a class="sticky-action" href="#rechner" data-wa-only data-wa-quick target="_blank" rel="noopener">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a class="sticky-action sticky-action-accent" href="#rechner">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="4" y="2" width="16" height="20" rx="2"/>
+        <line x1="8" y1="6" x2="16" y2="6"/>
+        <line x1="8" y1="10" x2="16" y2="10"/>
+        <line x1="8" y1="14" x2="12" y2="14"/>
+      </svg>
+      <span>Preis</span>
+    </a>
+  </nav>
+
+  <!-- Preview Floating Chip -->
+  <div class="preview-chip" id="preview-chip" role="note">
+    <span>Vorschau für <strong>KFZ-Meisterbetrieb Thomas Dahm</strong></span>
+    <button type="button" class="preview-chip-close" id="preview-chip-close" aria-label="Vorschau-Hinweis schließen">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="legal-modal" id="legal-modal" aria-labelledby="legal-modal-title">
+    <div class="modal-head">
+      <h3 id="legal-modal-title">Impressum</h3>
+      <button type="button" class="modal-close" id="legal-modal-close" aria-label="Fenster schließen">
+        <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body" id="legal-modal-body"></div>
+  </dialog>
+
+  <!-- Hidden contract data bridges -->
+  <div id="cfg-highlights" hidden>Unfallinstandsetzung &amp; Karosserieservice|Rost- und Korrosionsschutz|Ehrliche Diagnose &amp; Ersatzwagen</div>
+  <div id="cfg-street" hidden>Florinstr. 2</div>
+  <div id="cfg-city" hidden>56218 Mülheim-Kärlich</div>
+  <div id="cfg-phone" hidden>+49 (0)261 27445</div>
+  <script id="data-hours" type="application/json">{"1": [8, 17], "2": [8, 17], "3": [8, 17], "4": [8, 17], "5": [8, 17], "6": [8, 12]}</script>
+  <script id="data-services" type="application/json">[{"id": "insp", "name": "Inspektion nach Herstellervorgabe", "desc": "inkl. Ölwechsel und Prüfprotokoll", "prices": [189, 229, 289]}, {"id": "oel", "name": "Ölwechsel", "desc": "Öl, Filter, Entsorgung", "prices": [79, 95, 119]}, {"id": "brems", "name": "Bremsen vorne (Scheiben + Beläge)", "desc": "Teile + Einbau", "prices": [249, 299, 379]}, {"id": "reifen", "name": "Reifenwechsel inkl. Wuchten", "desc": "4 Räder, Einlagerung optional", "prices": [39, 45, 59]}, {"id": "klima", "name": "Klimaservice", "desc": "Absaugen, Dichtheit, Befüllen", "prices": [89, 99, 119]}, {"id": "hu", "name": "HU/AU-Vorbereitung", "desc": "Vorab-Check, Mängel vorher klären", "prices": [49, 49, 59]}, {"id": "diag", "name": "Fehlerdiagnose", "desc": "Auslesen + Bericht", "prices": [49, 49, 59]}]</script>
+  <script id="data-classes" type="application/json">[{"name": "Kleinwagen", "ex": "Polo, Corsa, i20, Fiesta"}, {"name": "Kompakt / Kombi", "ex": "Golf, Astra, A4, 3er, Octavia"}, {"name": "SUV / Van", "ex": "Tiguan, X5, Sharan, V-Klasse"}]</script>
+
+  <script>
+    function readText(id, fallback) {
+      const el = document.getElementById(id);
+      return el ? el.textContent.trim() : (fallback || "");
+    }
+
+    function readJson(id, fallback) {
+      try {
+        const el = document.getElementById(id);
+        if (!el) return fallback;
+        const parsed = JSON.parse(el.textContent);
+        return parsed !== null && typeof parsed === "object" ? parsed : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    const FIRM = {
+      name: readText("cfg-name", "Werkstatt"),
+      category: readText("cfg-category", ""),
+      street: readText("cfg-street", ""),
+      city: readText("cfg-city", ""),
+      phone: readText("cfg-phone", ""),
+      waDigits: (document.body.getAttribute("data-wa") || "").replace(/\D/g, ""),
+      highlights: readText("cfg-highlights", "")
+        .split("|")
+        .map((s) => s.trim())
+        .filter(Boolean)
+    };
+
+    const HOURS = readJson("data-hours", {});
+    const RAW_SERVICES = readJson("data-services", []);
+    const RAW_CLASSES = readJson("data-classes", []);
+
+    const SERVICES = Array.isArray(RAW_SERVICES) ? RAW_SERVICES : [];
+    const CLASSES = Array.isArray(RAW_CLASSES) && RAW_CLASSES.length > 0
+      ? RAW_CLASSES
+      : [{ name: "Standard", ex: "PKW" }];
+
+    const STORAGE_KEY = `rechner_${location.pathname}_${FIRM.name}`.replace(/[^a-zA-Z0-9_-]/g, "_");
+
+    const state = {
+      classIndex: 0,
+      services: SERVICES.length > 0 ? [SERVICES[0].id] : [],
+      date: "",
+      time: "08:00 – 10:00 Uhr",
+      name: "",
+      phone: "",
+      model: ""
+    };
+
+    let toastTimer = null;
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatEuro(num) {
+      return Math.round(num).toLocaleString("de-DE") + " €";
+    }
+
+    function roundTo5(val) {
+      return Math.round(val / 5) * 5;
+    }
+
+    function showToast(message) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = message;
+      el.classList.add("is-visible");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove("is-visible");
+      }, 3400);
+    }
+
+    function initWhatsAppVisibility() {
+      const hasWa = FIRM.waDigits.length > 0;
+      document.querySelectorAll("[data-wa-only]").forEach((el) => {
+        if (!hasWa) el.hidden = true;
+      });
+      document.querySelectorAll("[data-no-wa-only]").forEach((el) => {
+        el.hidden = hasWa;
+      });
+
+      const stickyBar = document.getElementById("mobile-sticky-bar");
+      if (stickyBar) stickyBar.classList.toggle("no-wa", !hasWa);
+
+      const callFormBtn = document.getElementById("btn-call-form");
+      if (callFormBtn && !hasWa) {
+        callFormBtn.classList.remove("btn-secondary");
+        callFormBtn.classList.add("btn-primary");
+      }
+
+      if (hasWa) {
+        const quickMsg = encodeURIComponent(`Hallo ${FIRM.name}-Team, ich möchte einen Termin anfragen.`);
+        document.querySelectorAll("[data-wa-quick]").forEach((el) => {
+          el.setAttribute("href", `https://wa.me/${FIRM.waDigits}?text=${quickMsg}`);
+        });
+      }
+    }
+
+    function renderHighlights() {
+      const wall = document.getElementById("highlights-wall");
+      const aboutFacts = document.getElementById("about-facts");
+      const checkSvg = '<svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+      const items = FIRM.highlights.length > 0 ? FIRM.highlights : ["Persönliche Beratung vor Ort"];
+
+      if (wall) {
+        wall.innerHTML = items.map((item) => `<div class="highlight-card">${checkSvg}<span>${escapeHtml(item)}</span></div>`).join("");
+      }
+      if (aboutFacts) {
+        aboutFacts.innerHTML = items.map((item) => `<div class="about-fact-item">${checkSvg}<span>${escapeHtml(item)}</span></div>`).join("");
+      }
+    }
+
+    function toMinutes(hourVal) {
+      const h = Number(hourVal);
+      if (!Number.isFinite(h)) return null;
+      const hrs = Math.floor(h);
+      const mins = Math.round((h - hrs) * 60);
+      return hrs * 60 + mins;
+    }
+
+    function formatMins(totalMins) {
+      const hrs = Math.floor(totalMins / 60);
+      const mins = totalMins % 60;
+      return `${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
+    }
+
+    function getDayWindow(dayNum) {
+      const entry = HOURS[String(dayNum)];
+      if (!Array.isArray(entry) || entry.length < 2) return null;
+      const open = toMinutes(entry[0]);
+      const close = toMinutes(entry[1]);
+      if (open === null || close === null || close <= open) return null;
+      return [open, close];
+    }
+
+    function renderHoursAndStatus() {
+      const dayNames = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+      const dayShort = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+      const order = [1, 2, 3, 4, 5, 6, 0];
+
+      const now = new Date();
+      const today = now.getDay();
+      const nowMins = now.getHours() * 60 + now.getMinutes();
+
+      const tbody = document.getElementById("hours-tbody");
+      if (tbody) {
+        tbody.innerHTML = order.map((d) => {
+          const win = getDayWindow(d);
+          const timeStr = win ? `${formatMins(win[0])} – ${formatMins(win[1])} Uhr` : "Geschlossen";
+          return `<tr class="${d === today ? "is-today" : ""}"><td>${dayNames[d]}</td><td class="tabular">${timeStr}</td></tr>`;
+        }).join("");
+      }
+
+      let isOpen = false;
+      let statusText = "Öffnungszeiten auf Anfrage";
+      const todayWin = getDayWindow(today);
+
+      if (todayWin && nowMins >= todayWin[0] && nowMins < todayWin[1]) {
+        isOpen = true;
+        statusText = `Jetzt geöffnet bis ${formatMins(todayWin[1])} Uhr`;
+      } else if (todayWin && nowMins < todayWin[0]) {
+        statusText = `Öffnet heute um ${formatMins(todayWin[0])} Uhr`;
+      } else {
+        for (let offset = 1; offset <= 7; offset++) {
+          const nextDay = (today + offset) % 7;
+          const nextWin = getDayWindow(nextDay);
+          if (nextWin) {
+            const label = offset === 1 ? "morgen" : dayShort[nextDay];
+            statusText = `Öffnet ${label} um ${formatMins(nextWin[0])} Uhr`;
+            break;
+          }
+        }
+      }
+
+      ["hero-status", "card-status"].forEach((prefix) => {
+        const txt = document.getElementById(`${prefix}-text`);
+        const dot = document.getElementById(`${prefix}-dot`);
+        if (txt) txt.textContent = statusText;
+        if (dot) dot.classList.toggle("is-open", isOpen);
+      });
+    }
+
+    function getServicePrice(svc, classIdx) {
+      if (Array.isArray(svc.prices) && svc.prices.length > 0) {
+        const idx = Math.max(0, Math.min(classIdx, svc.prices.length - 1));
+        const val = Number(svc.prices[idx]);
+        return Number.isFinite(val) ? val : 0;
+      }
+      const p = Number(svc.price);
+      return Number.isFinite(p) ? p : 0;
+    }
+
+    function getMinDisplayPrice(svc) {
+      if (Array.isArray(svc.prices) && svc.prices.length > 0) {
+        const nums = svc.prices.map(Number).filter(Number.isFinite);
+        const min = nums.length > 0 ? Math.min(...nums) : 0;
+        return `ab ${formatEuro(min)}`;
+      }
+      return `ab ${formatEuro(Number(svc.price) || 0)}`;
+    }
+
+    function renderServiceCards() {
+      const grid = document.getElementById("services-grid");
+      if (!grid) return;
+      const wrenchSvg = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>';
+      const arrowSvg = '<svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>';
+
+      grid.innerHTML = SERVICES.map((svc) => `
+        <article class="service-card">
+          <div>
+            <div class="service-card-top">
+              <span class="service-icon-box" aria-hidden="true">${wrenchSvg}</span>
+              <span class="service-price-pill tabular">${escapeHtml(getMinDisplayPrice(svc))}</span>
+            </div>
+            <h3>${escapeHtml(svc.name || "")}</h3>
+            <p class="service-desc">${escapeHtml(svc.desc || "")}</p>
+          </div>
+          <button type="button" class="btn btn-secondary service-add-btn js-add-service" data-service-id="${escapeHtml(svc.id)}">
+            <span>In den Rechner</span>
+            ${arrowSvg}
+          </button>
+        </article>
+      `).join("");
+    }
+
+    function renderPriceTable() {
+      const thead = document.getElementById("price-thead");
+      const tbody = document.getElementById("price-tbody");
+      const mobileList = document.getElementById("price-mobile-list");
+
+      if (thead) {
+        thead.innerHTML = `<tr>
+          <th>Leistung</th>
+          ${CLASSES.map((c) => `<th>${escapeHtml(c.name || "")}<span class="price-th-sub">${escapeHtml(c.ex || "")}</span></th>`).join("")}
+        </tr>`;
+      }
+
+      if (tbody) {
+        tbody.innerHTML = SERVICES.map((svc) => `
+          <tr>
+            <td><strong>${escapeHtml(svc.name || "")}</strong><br><span class="price-th-sub">${escapeHtml(svc.desc || "")}</span></td>
+            ${CLASSES.map((_, idx) => `<td class="price-cell tabular">ab ${formatEuro(getServicePrice(svc, idx))}</td>`).join("")}
+          </tr>
+        `).join("");
+      }
+
+      if (mobileList) {
+        mobileList.innerHTML = SERVICES.map((svc) => `
+          <div class="price-mobile-item">
+            <div class="price-mobile-title">${escapeHtml(svc.name || "")}</div>
+            <div class="price-mobile-desc">${escapeHtml(svc.desc || "")}</div>
+            <div class="price-mobile-cols">
+              ${CLASSES.map((c, idx) => `
+                <div class="price-mobile-box">
+                  <span class="price-mobile-cls">${escapeHtml(c.name || "")}</span>
+                  <span class="price-mobile-val tabular">ab ${formatEuro(getServicePrice(svc, idx))}</span>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `).join("");
+      }
+    }
+
+    function calculateEstimate() {
+      const cls = CLASSES[state.classIndex] || CLASSES[0];
+      const selectedServices = SERVICES.filter((s) => state.services.includes(s.id));
+      const subtotal = selectedServices.reduce((sum, s) => sum + getServicePrice(s, state.classIndex), 0);
+      const minPrice = roundTo5(subtotal * 0.9);
+      const maxPrice = roundTo5(subtotal * 1.1);
+      return { cls, selectedServices, subtotal, minPrice, maxPrice };
+    }
+
+    function formatRangeText(calc) {
+      if (calc.selectedServices.length === 0) return "0 €";
+      return calc.minPrice === calc.maxPrice
+        ? `ca. ${formatEuro(calc.minPrice)}`
+        : `ca. ${calc.minPrice.toLocaleString("de-DE")}–${formatEuro(calc.maxPrice)}`;
+    }
+
+    function renderCalculator() {
+      const classContainer = document.getElementById("calc-classes");
+      if (classContainer) {
+        classContainer.innerHTML = CLASSES.map((c, idx) => {
+          const active = idx === state.classIndex;
+          return `<button type="button" class="class-btn${active ? " is-active" : ""}" role="radio" aria-checked="${active}" data-class-idx="${idx}">
+            <span class="class-btn-name">${escapeHtml(c.name || "")}</span>
+            <span class="class-btn-ex">${escapeHtml(c.ex || "")}</span>
+          </button>`;
+        }).join("");
+      }
+
+      const svcContainer = document.getElementById("calc-services");
+      if (svcContainer) {
+        svcContainer.innerHTML = SERVICES.map((s) => {
+          const active = state.services.includes(s.id);
+          const price = getServicePrice(s, state.classIndex);
+          return `<button type="button" class="service-chip${active ? " is-active" : ""}" aria-pressed="${active}" data-service-id="${escapeHtml(s.id)}">
+            <span class="chip-left">
+              <span class="chip-check" aria-hidden="true">
+                ${active ? '<svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>' : ""}
+              </span>
+              <span class="chip-title">${escapeHtml(s.name || "")}</span>
+            </span>
+            <span class="chip-price tabular">ab ${formatEuro(price)}</span>
+          </button>`;
+        }).join("");
+      }
+
+      const calc = calculateEstimate();
+      const totalEl = document.getElementById("calc-total");
+      const sublineEl = document.getElementById("calc-subline");
+      const listEl = document.getElementById("calc-summary-list");
+
+      if (totalEl && sublineEl) {
+        if (calc.selectedServices.length === 0) {
+          totalEl.textContent = "0 €";
+          sublineEl.textContent = "Bitte mindestens eine Leistung auswählen · Beispielpreise – Sie legen Ihre Preise fest";
+        } else {
+          totalEl.textContent = formatRangeText(calc);
+          sublineEl.textContent = "Beispielpreise – Sie legen Ihre Preise fest";
+        }
+      }
+
+      if (listEl) {
+        const items = [`<li><span>Fahrzeugklasse</span><strong>${escapeHtml(calc.cls.name || "")}</strong></li>`];
+        if (calc.selectedServices.length === 0) {
+          items.push("<li><span>Leistungen</span><strong>Noch keine Auswahl</strong></li>");
+        } else {
+          calc.selectedServices.forEach((s) => {
+            items.push(`<li><span>${escapeHtml(s.name || "")}</span><strong class="tabular">ab ${formatEuro(getServicePrice(s, state.classIndex))}</strong></li>`);
+          });
+        }
+        listEl.innerHTML = items.join("");
+      }
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== "object") return;
+        if (Number.isInteger(parsed.classIndex) && parsed.classIndex >= 0 && parsed.classIndex < CLASSES.length) {
+          state.classIndex = parsed.classIndex;
+        }
+        if (Array.isArray(parsed.services)) {
+          state.services = parsed.services.filter((id) => SERVICES.some((s) => s.id === id));
+        }
+        if (typeof parsed.date === "string") state.date = parsed.date;
+        if (typeof parsed.time === "string") state.time = parsed.time;
+        if (typeof parsed.name === "string") state.name = parsed.name;
+        if (typeof parsed.phone === "string") state.phone = parsed.phone;
+        if (typeof parsed.model === "string") state.model = parsed.model;
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function toLocalDateStr(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function validateDateHint(warningMessage) {
+      const dateInput = document.getElementById("f-date");
+      const hint = document.getElementById("f-date-hint");
+      if (!dateInput || !hint) return;
+      if (warningMessage) {
+        hint.textContent = warningMessage;
+        hint.className = "field-hint is-warn";
+        return;
+      }
+      if (!dateInput.value) {
+        hint.textContent = "Frühestens ab morgen (ohne Sonntag)";
+        hint.className = "field-hint";
+        return;
+      }
+      const chosen = new Date(dateInput.value + "T12:00:00");
+      if (chosen.getDay() === 0) {
+        dateInput.value = "";
+        state.date = "";
+        hint.textContent = "Sonntags geschlossen – bitte Mo–Sa wählen.";
+        hint.className = "field-hint is-warn";
+      } else {
+        hint.textContent = "Wunschtermin vorgemerkt";
+        hint.className = "field-hint";
+      }
+    }
+
+    function syncInputsFromState() {
+      const dateInput = document.getElementById("f-date");
+      const timeSelect = document.getElementById("f-time");
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+
+      if (nameInput) nameInput.value = state.name;
+      if (phoneInput) phoneInput.value = state.phone;
+      if (modelInput) modelInput.value = state.model;
+      if (timeSelect && state.time) timeSelect.value = state.time;
+
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setHours(12, 0, 0, 0);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        const minStr = toLocalDateStr(tomorrow);
+        dateInput.min = minStr;
+        const storedValid = Boolean(
+          state.date &&
+          state.date >= minStr &&
+          new Date(state.date + "T12:00:00").getDay() !== 0
+        );
+        if (storedValid) {
+          dateInput.value = state.date;
+        } else {
+          dateInput.value = "";
+          state.date = "";
+        }
+        validateDateHint();
+      }
+    }
+
+    function validateForm() {
+      const dateInput = document.getElementById("f-date");
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const feedback = document.getElementById("form-feedback");
+
+      const dateVal = dateInput ? dateInput.value : "";
+      const nameVal = (nameInput ? nameInput.value : "").trim();
+      const phoneVal = (phoneInput ? phoneInput.value : "").trim();
+
+      const dateBad = !dateVal || new Date(dateVal + "T12:00:00").getDay() === 0;
+      const nameBad = nameVal.length < 2;
+      const phoneBad = phoneVal.replace(/[^0-9+]/g, "").length < 6;
+
+      if (dateInput) dateInput.classList.toggle("is-invalid", dateBad);
+      if (nameInput) nameInput.classList.toggle("is-invalid", nameBad);
+      if (phoneInput) phoneInput.classList.toggle("is-invalid", phoneBad);
+
+      if (dateBad || nameBad || phoneBad) {
+        if (feedback) {
+          feedback.textContent = "Bitte Wunschtermin (Mo–Sa), Ihren Namen und Ihre Telefonnummer angeben.";
+        }
+        if (dateBad && dateInput) dateInput.focus();
+        else if (nameBad && nameInput) nameInput.focus();
+        else if (phoneBad && phoneInput) phoneInput.focus();
+        return false;
+      }
+
+      if (feedback) feedback.textContent = "";
+      return true;
+    }
+
+    function buildInquiryMessage() {
+      const calc = calculateEstimate();
+      const lines = [
+        `Hallo ${FIRM.name}-Team, ich möchte einen Termin anfragen:`,
+        "",
+        `Fahrzeugklasse: ${calc.cls.name}`
+      ];
+
+      if (state.model.trim()) {
+        lines.push(`Fahrzeug: ${state.model.trim()}`);
+      }
+
+      if (calc.selectedServices.length > 0) {
+        const svcLines = calc.selectedServices.map(
+          (s) => `- ${s.name} (ab ${formatEuro(getServicePrice(s, state.classIndex))})`
+        );
+        lines.push(`Leistungen:\n${svcLines.join("\n")}`);
+        lines.push(`Geschätzter Preisrahmen: ${formatRangeText(calc)}`);
+      } else {
+        lines.push("Leistungen: Allgemeine Beratung / Check");
+      }
+
+      if (state.date) {
+        const [y, m, d] = state.date.split("-");
+        lines.push(`Wunschtermin: ${d}.${m}.${y} (${state.time || "nach Absprache"})`);
+      }
+
+      if (state.name.trim()) lines.push(`Name: ${state.name.trim()}`);
+      if (state.phone.trim()) lines.push(`Telefon: ${state.phone.trim()}`);
+      return lines.join("\n");
+    }
+
+    function bindEvents() {
+      const classContainer = document.getElementById("calc-classes");
+      const svcContainer = document.getElementById("calc-services");
+      const servicesGrid = document.getElementById("services-grid");
+      const resetBtn = document.getElementById("calc-reset");
+
+      if (classContainer) {
+        classContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-class-idx]");
+          if (!btn) return;
+          state.classIndex = Number(btn.getAttribute("data-class-idx")) || 0;
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (svcContainer) {
+        svcContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-service-id]");
+          if (!btn) return;
+          const id = btn.getAttribute("data-service-id");
+          const idx = state.services.indexOf(id);
+          if (idx >= 0) state.services.splice(idx, 1);
+          else state.services.push(id);
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (servicesGrid) {
+        servicesGrid.addEventListener("click", (e) => {
+          const btn = e.target.closest(".js-add-service");
+          if (!btn) return;
+          const id = btn.getAttribute("data-service-id");
+          if (id && SERVICES.some((s) => s.id === id) && !state.services.includes(id)) {
+            state.services.push(id);
+            saveState();
+            renderCalculator();
+          }
+          const target = document.getElementById("rechner");
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          showToast("Leistung in den Preisrechner übernommen");
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          state.classIndex = 0;
+          state.services = [];
+          saveState();
+          renderCalculator();
+          showToast("Auswahl zurückgesetzt");
+        });
+      }
+
+      const dateInput = document.getElementById("f-date");
+      const timeSelect = document.getElementById("f-time");
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+
+      if (dateInput) {
+        dateInput.addEventListener("change", () => {
+          const val = dateInput.value;
+          const minStr = dateInput.min || "";
+          dateInput.classList.remove("is-invalid");
+          if (!val) {
+            state.date = "";
+            validateDateHint();
+            saveState();
+            return;
+          }
+          if (minStr && val < minStr) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Frühestens ab morgen – bitte Datum ab morgen wählen.");
+            saveState();
+            return;
+          }
+          if (new Date(val + "T12:00:00").getDay() === 0) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Sonntags geschlossen – bitte Mo–Sa wählen.");
+            saveState();
+            return;
+          }
+          state.date = val;
+          validateDateHint();
+          saveState();
+        });
+      }
+
+      if (timeSelect) {
+        timeSelect.addEventListener("change", () => {
+          state.time = timeSelect.value;
+          saveState();
+        });
+      }
+      if (nameInput) {
+        nameInput.addEventListener("input", () => {
+          state.name = nameInput.value;
+          nameInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (phoneInput) {
+        phoneInput.addEventListener("input", () => {
+          state.phone = phoneInput.value;
+          phoneInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (modelInput) {
+        modelInput.addEventListener("input", () => {
+          state.model = modelInput.value;
+          saveState();
+        });
+      }
+
+      const btnWa = document.getElementById("btn-whatsapp");
+      if (btnWa) {
+        btnWa.addEventListener("click", () => {
+          if (!FIRM.waDigits) return;
+          if (!validateForm()) return;
+          const message = buildInquiryMessage();
+          const waUrl = `https://wa.me/${FIRM.waDigits}?text=${encodeURIComponent(message)}`;
+          window.open(waUrl, "_blank", "noopener");
+        });
+      }
+
+      const btnCopy = document.getElementById("btn-copy-summary");
+      if (btnCopy) {
+        btnCopy.addEventListener("click", async () => {
+          const message = buildInquiryMessage();
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(message);
+              showToast("Anfrage-Text in die Zwischenablage kopiert");
+            } else {
+              showToast("Bereit für Ihren Anruf");
+            }
+          } catch (e) {
+            showToast("Bereit für Ihren Anruf");
+          }
+        });
+      }
+
+      const chipClose = document.getElementById("preview-chip-close");
+      const chip = document.getElementById("preview-chip");
+      if (chipClose && chip) {
+        chipClose.addEventListener("click", () => {
+          chip.hidden = true;
+        });
+      }
+    }
+
+    function initBeforeAfterSlider() {
+      const frame = document.getElementById("ba-frame");
+      const beforeWrap = document.getElementById("ba-before-wrap");
+      const divider = document.getElementById("ba-divider");
+      const range = document.getElementById("ba-range");
+      if (!frame || !beforeWrap || !divider || !range) return;
+
+      function setPosition(pct) {
+        const clamped = Math.max(0, Math.min(100, Number(pct)));
+        beforeWrap.style.clipPath = `inset(0 ${100 - clamped}% 0 0)`;
+        divider.style.left = `${clamped}%`;
+        range.value = String(Math.round(clamped));
+      }
+
+      function updateFromClientX(clientX) {
+        const rect = frame.getBoundingClientRect();
+        if (!rect.width) return;
+        setPosition(((clientX - rect.left) / rect.width) * 100);
+      }
+
+      let dragging = false;
+      range.addEventListener("input", (e) => setPosition(e.target.value));
+      range.addEventListener("pointerdown", (e) => {
+        dragging = true;
+        updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointermove", (e) => {
+        if (dragging) updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointerup", () => { dragging = false; });
+      window.addEventListener("pointercancel", () => { dragging = false; });
+
+      setPosition(50);
+    }
+
+    function initLegalModal() {
+      const modal = document.getElementById("legal-modal");
+      const titleEl = document.getElementById("legal-modal-title");
+      const bodyEl = document.getElementById("legal-modal-body");
+      const closeBtn = document.getElementById("legal-modal-close");
+      if (!modal || !titleEl || !bodyEl) return;
+
+      const legalTexts = {
+        impressum: {
+          title: "Impressum",
+          html: `<p><strong>Platzhalter — Angaben des Inhabers</strong></p>
+            <p>${escapeHtml(FIRM.name)}<br>${escapeHtml(FIRM.street)}<br>${escapeHtml(FIRM.city)}<br>Telefon: ${escapeHtml(FIRM.phone)}</p>
+            <p>Hinweis: Dies ist ein unverbindlicher Website-Entwurf. Vor Veröffentlichung werden hier die vollständigen gesetzlichen Pflichtangaben des Inhabers eingesetzt.</p>`
+        },
+        datenschutz: {
+          title: "Datenschutz",
+          html: `<p><strong>Platzhalter — Angaben des Inhabers</strong></p>
+            <p>Dieser Entwurf lädt keine externen Schriftarten, keine Tracking-Skripte und keine eingebetteten Karten. Ihre Eingaben im Preisrechner werden ausschließlich lokal in Ihrem Browser (localStorage) zwischengespeichert.</p>
+            <p>Erst wenn Sie aktiv auf „WhatsApp“ oder „Route planen“ klicken, verlassen Sie diese Seite.</p>`
+        }
+      };
+
+      document.querySelectorAll("[data-legal]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = legalTexts[btn.getAttribute("data-legal")] || legalTexts.impressum;
+          titleEl.textContent = item.title;
+          bodyEl.innerHTML = item.html;
+          if (typeof modal.showModal === "function") modal.showModal();
+          else modal.setAttribute("open", "");
+        });
+      });
+
+      const closeModal = () => {
+        if (typeof modal.close === "function") modal.close();
+        else modal.removeAttribute("open");
+      };
+
+      if (closeBtn) closeBtn.addEventListener("click", closeModal);
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+    }
+
+    function syncHeaderOffset() {
+      const header = document.querySelector(".site-header");
+      if (header) {
+        document.documentElement.style.setProperty("--header-offset", `${header.offsetHeight + 12}px`);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      syncHeaderOffset();
+      window.addEventListener("resize", syncHeaderOffset);
+      initWhatsAppVisibility();
+      renderHighlights();
+      renderHoursAndStatus();
+      renderServiceCards();
+      renderPriceTable();
+      loadState();
+      syncInputsFromState();
+      renderCalculator();
+      bindEvents();
+      initBeforeAfterSlider();
+      initLegalModal();
+      setInterval(renderHoursAndStatus, 60000);
+    });
+  </script>
+<style id="sf-post">.preview-chip{position:static!important;display:inline-flex!important;margin:0 0 12px!important;box-shadow:none!important;max-width:100%!important;font-size:12.5px!important;z-index:auto!important}.preview-chip-close{display:none!important}.sf-hide{display:none!important}</style>
+<script id="sf-post-js">(function(){function run(){
+var c=document.querySelector('.preview-chip'),h=document.querySelector('.hero h1');
+if(c&&h){var box=h.closest('.hero-copy')||h.parentNode;box.insertBefore(c,box.firstChild);}
+if(false){
+ var st=document.getElementById('hero-status-text');if(st){var p=st.closest('[id*=status-pill],[class*=status],[class*=pill]')||st.parentNode;p.classList.add('sf-hide');}
+ document.querySelectorAll('span,small,div,p').forEach(function(e){if(e.children.length<3&&/^(Jetzt geöffnet|Geschlossen ·|Öffnet (heute|morgen))/.test((e.textContent||'').trim()))e.classList.add('sf-hide');});
+ document.querySelectorAll('tbody').forEach(function(tb){if(/Montag|Dienstag/.test(tb.textContent)){tb.innerHTML='<tr><td colspan="2">Öffnungszeiten auf Anfrage – rufen Sie uns kurz an.</td></tr>';}});
+}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,0)});else setTimeout(run,0);})();</script>
+</body>
+</html>
